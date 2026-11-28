@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261128.4 (2026-11-28)
+- [system] fix: a game opened by another launcher (a game hub, an older script) with only its libretro core starts in RetroArch instead of failing;
+
 ## 20261128.3 (2026-11-28)
 - [system] fix: on the RG43V PRO and RG52 MINI the power button no longer freezes the console in a kernel sleep state; it turns the screen off and pauses, as on the R36S;
 - [web] theme store: Adroit, Alekfull NX, Canvas and Colorful Revisited (from ES-DE); Atelier 1.0.2; every Arch R system, collection and app gets art in each theme's style;
