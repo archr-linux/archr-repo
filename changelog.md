@@ -30,6 +30,7 @@ entry in the same command).
 ## 20261128.3 (2026-11-28)
 - [system] fix: on the RG43V PRO and RG52 MINI the power button no longer freezes the console in a kernel sleep state; it turns the screen off and pauses, as on the R36S;
 - [web] theme store: Adroit, Alekfull NX, Canvas and Colorful Revisited (from ES-DE); Atelier 1.0.2; every Arch R system, collection and app gets art in each theme's style;
+- [web] theme store: Artflix Revisited (from ES-DE, by TheGrizzMD); Alekfull NX and Canvas 1.0.2;
 
 ## 20261128.2 (2026-11-28)
 - [launcher] new feature: the theme store installs a theme's clips (mp4 up to 8 MB) and shows its whole author and license; a rounded tinted picture keeps its tint; the quick menu shows one row of button hints; launcher 0.6.1 (9d1f54a);
