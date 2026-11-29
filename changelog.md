@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261129.2 (2026-11-29)
+- [system] fix: emulators that were never installed (AdvanceMame for CPS1/2/3, the Media Player ffmpeg core, the BK system) are no longer offered; Hatari standalone for Atari ST starts again;
+
 ## 20261129.1 (2026-11-29)
 - [system] fix: a tap on FN now closes the Music Player, which saves no state and used to stay open (players were left with the power button);
 
