@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261129.3 (2026-11-29)
+- [launcher] new feature: remote support (launcher 0.7.0). Settings, System, Remote support opens a session for the Arch R team only when you allow it: a code on screen, a notice at the top while it is on (in games too), it ends when you choose or after 60 minutes;
+
 ## 20261129.2 (2026-11-29)
 - [system] fix: emulators that were never installed (AdvanceMame for CPS1/2/3, the Media Player ffmpeg core, the BK system) are no longer offered; Hatari standalone for Atari ST starts again;
 
