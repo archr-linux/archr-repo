@@ -1,6 +1,14 @@
 {
   "updates": [
     {
+      "id": "20261129.1",
+      "date": "2026-11-29",
+      "size": 635781120,
+      "sha256": "7d47d6852ff028d2980f28ed83fd8d2d49bcf39c27504a37cb887299bcd20e35",
+      "packages": 94,
+      "url": "https://github.com/archr-linux/archr-repo/releases/download/offline/archr-update-20261129.1.tar"
+    },
+    {
       "id": "20261129",
       "date": "2026-11-29",
       "size": 635781120,
