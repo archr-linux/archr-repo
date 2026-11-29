@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261129.1 (2026-11-29)
+- [system] fix: a tap on FN now closes the Music Player, which saves no state and used to stay open (players were left with the power button);
+
 ## 20261129 (2026-11-29)
 - [system] fix: a PortMaster left with empty files after a power cut (every port failing with pm_finish: command not found) is repaired from the bundled release before the next port;
 
