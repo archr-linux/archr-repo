@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261129 (2026-11-29)
+- [system] fix: a PortMaster left with empty files after a power cut (every port failing with pm_finish: command not found) is repaired from the bundled release before the next port;
+
 ## 20261128.4 (2026-11-28)
 - [system] fix: a game opened by another launcher (a game hub, an older script) with only its libretro core starts in RetroArch instead of failing;
 
