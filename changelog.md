@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.7 (2026-11-30)
+- [launcher] new feature: launcher 0.8.0 reorganizes Settings into 12 clear sections (Network, Sound and screen, Controls, Games, Library, Appearance, Achievements, Battery and power, Performance, Storage, Region and language, System); nothing saved changes, a one-time notice explains it;
+- [system] new feature: real sleep as an experimental option in Battery and power (off by default; it can freeze some consoles);
+- [web] docs: new Settings page with where every option is and what it does, and where each one moved from;
+
 ## 20261130.6 (2026-11-30)
 - [system] new feature: small offline update files (only the packages that changed) for consoles on one exact version; the console refuses them on any other version and asks for the full file; launcher 0.7.6;
 - [web] update page: tell it your console's version and it shows the one file to download (the small one when it exists for that version, else the full one);
