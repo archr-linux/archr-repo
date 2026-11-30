@@ -27,9 +27,19 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261129.6 (2026-11-29)
+- [launcher] new feature: launcher 0.7.1 draws themes converted from ES-DE like the original (grids, carousels, wheels, sounds, scrolling text, button hints); large themes open faster and use less memory;
+- [launcher] theme store: Adroit 1.1.0, equal to the original ES-DE theme (needs launcher 0.7.1);
+- [launcher] theme store: Alekfull NX 1.1.0, equal to the original ES-DE theme (needs launcher 0.7.1);
+- [launcher] theme store: Artflix Revisited 1.1.0, equal to the original ES-DE theme (needs launcher 0.7.1);
+- [launcher] theme store: Atelier 1.1.0, equal to the original ES-DE theme (needs launcher 0.7.1);
+- [launcher] theme store: Canvas 1.1.0, equal to the original ES-DE theme (needs launcher 0.7.1);
+- [launcher] theme store: Colorful Revisited 1.1.0, equal to the original ES-DE theme (needs launcher 0.7.1);
+
 ## 20261129.5 (2026-11-29)
 - [system] fix: on R36S clone boards the launcher and SDL programs read A as A again (the clone pad had no mapping, so A and B came swapped outside RetroArch);
 - [web] overlay generator: clone overlays carry the R36S pad identity, so the A/B swap option now swaps the launcher and RetroArch together;
+- [web] new feature: offline overlay generator as a ready-made program for Windows, macOS and Linux (no Python needed): double-click, answer the questions step by step in English, Portuguese, Spanish or Russian;
 
 ## 20261129.4 (2026-11-29)
 - [system] fix: a PortMaster left zero-filled by a power cut (not only empty) is repaired before the next port; ports whose runtime could not be fetched because of it (Timespinner: mono not found) start again;
