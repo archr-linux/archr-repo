@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.5 (2026-11-30)
+- [launcher] performance: launcher 0.7.5 brings back the faster theme screens (11-15% less work per frame than 0.7.4) with bounded caches, and a theme video background no longer leaks graphics memory;
+
 ## 20261130.4 (2026-11-30)
 - [system] fix: apps that start games with an unfilled command line (ROM stores) get the right system and the system's default core, PortMaster runtimes keep their execute permission, and the exit shortcut closes such an app after it reinstalls itself;
 
