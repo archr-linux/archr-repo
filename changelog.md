@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261129.5 (2026-11-29)
+- [system] fix: on R36S clone boards the launcher and SDL programs read A as A again (the clone pad had no mapping, so A and B came swapped outside RetroArch);
+- [web] overlay generator: clone overlays carry the R36S pad identity, so the A/B swap option now swaps the launcher and RetroArch together;
+
 ## 20261129.4 (2026-11-29)
 - [system] fix: a PortMaster left zero-filled by a power cut (not only empty) is repaired before the next port; ports whose runtime could not be fetched because of it (Timespinner: mono not found) start again;
 
