@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.3 (2026-11-30)
+- [system] fix: changing the suspend mode in Settings no longer fails with Could not apply (the power service hit its restart limit);
+
 ## 20261130.2 (2026-11-30)
 - [launcher] fix: launcher 0.7.4 goes back to 0.7.2's drawing; 0.7.3 kept using more memory and the launcher could be closed for lack of it;
 
