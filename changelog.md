@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.2 (2026-11-30)
+- [launcher] fix: launcher 0.7.4 goes back to 0.7.2's drawing; 0.7.3 kept using more memory and the launcher could be closed for lack of it;
+
 ## 20261130.1 (2026-11-30)
 - [system] fix: a game started by another app with the system left as %SYSTEM% (a ROM store that copies the command line) finds its system from the ROM's folder;
 
