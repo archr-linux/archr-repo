@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.6 (2026-11-30)
+- [system] new feature: small offline update files (only the packages that changed) for consoles on one exact version; the console refuses them on any other version and asks for the full file; launcher 0.7.6;
+- [web] update page: tell it your console's version and it shows the one file to download (the small one when it exists for that version, else the full one);
+
 ## 20261130.5 (2026-11-30)
 - [launcher] performance: launcher 0.7.5 brings back the faster theme screens (11-15% less work per frame than 0.7.4) with bounded caches, and a theme video background no longer leaks graphics memory;
 
