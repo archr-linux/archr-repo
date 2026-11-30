@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.9 (2026-11-30)
+- [system] fix updates stopping halfway (not overwriting dir with file /roms) on consoles where a port had turned /roms into a folder; the link comes back at boot and before installing, and the folder's files go to the ROMs partition;
+
 ## 20261130.8 (2026-11-30)
 - [launcher] fix Settings showing default values (60% volume) for a moment on the first opening after power on (#74); launcher 0.8.1;
 
