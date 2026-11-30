@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.1 (2026-11-30)
+- [system] fix: a game started by another app with the system left as %SYSTEM% (a ROM store that copies the command line) finds its system from the ROM's folder;
+
 ## 20261130 (2026-11-30)
 - [launcher] performance: launcher 0.7.3 opens and moves theme screens faster (each view built once, texts laid out once, a hashed text cache); the slowest frames drop by up to half;
 
