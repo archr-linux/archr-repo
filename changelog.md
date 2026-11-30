@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.4 (2026-11-30)
+- [system] fix: apps that start games with an unfilled command line (ROM stores) get the right system and the system's default core, PortMaster runtimes keep their execute permission, and the exit shortcut closes such an app after it reinstalls itself;
+
 ## 20261130.3 (2026-11-30)
 - [system] fix: changing the suspend mode in Settings no longer fails with Could not apply (the power service hit its restart limit);
 
