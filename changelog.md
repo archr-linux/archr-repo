@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130 (2026-11-30)
+- [launcher] performance: launcher 0.7.3 opens and moves theme screens faster (each view built once, texts laid out once, a hashed text cache); the slowest frames drop by up to half;
+
 ## 20261129.7 (2026-11-29)
 - [launcher] fix: the theme store's Use now applies and saves the theme at once (it was lost when the store was opened from the START shortcut); launcher 0.7.2;
 - [web] docs: theme keys and behaviours of launcher 0.6.2 to 0.7.2;
