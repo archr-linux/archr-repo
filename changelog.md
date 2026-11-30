@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261129.7 (2026-11-29)
+- [launcher] fix: the theme store's Use now applies and saves the theme at once (it was lost when the store was opened from the START shortcut); launcher 0.7.2;
+- [web] docs: theme keys and behaviours of launcher 0.6.2 to 0.7.2;
+
 ## 20261129.6 (2026-11-29)
 - [launcher] new feature: launcher 0.7.1 draws themes converted from ES-DE like the original (grids, carousels, wheels, sounds, scrolling text, button hints); large themes open faster and use less memory;
 - [launcher] theme store: Adroit 1.1.0, equal to the original ES-DE theme (needs launcher 0.7.1);
