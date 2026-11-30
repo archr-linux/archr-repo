@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.8 (2026-11-30)
+- [launcher] fix Settings showing default values (60% volume) for a moment on the first opening after power on (#74); launcher 0.8.1;
+
 ## 20261130.7 (2026-11-30)
 - [launcher] new feature: launcher 0.8.0 reorganizes Settings into 12 clear sections (Network, Sound and screen, Controls, Games, Library, Appearance, Achievements, Battery and power, Performance, Storage, Region and language, System); nothing saved changes, a one-time notice explains it;
 - [system] new feature: real sleep as an experimental option in Battery and power (off by default; it can freeze some consoles);
