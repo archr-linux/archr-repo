@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261201.1 (2026-12-01)
+- [launcher] fix: a saved Wi-Fi network joins with its stored password instead of asking for it again;
+- [launcher] fix: on the R45H the internal Wi-Fi is no longer reported as a busy USB port;
+- [system] fix: R45H and R46H screens wake from the alternative sleep without turning white;
+- [system] fix: remote support follows a new connection after the network changes and shows the session as connected;
+
 ## 20261201 (2026-12-01)
 > **Battery percentage that matches** R36S consoles learn their battery's real capacity over a full charge and discharge, so the percentage no longer shows 20% on an empty battery.
 - [system] new feature: the battery percentage follows the real battery on R36S consoles: Arch R learns each pack's real capacity from a full charge to the low battery power off (instead of the 3200 mAh the device tree declares) and the gauge reads 0% when the pack is empty (an R36S V22 used to show 23% there); RK817 gauge fixes from Chris Morgan's V2 series (state of charge at boot, recalibration after sleep) (#74, #75);
