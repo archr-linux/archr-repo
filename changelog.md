@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261201 (2026-12-01)
+> **Battery percentage that matches** R36S consoles learn their battery's real capacity over a full charge and discharge, so the percentage no longer shows 20% on an empty battery.
+- [system] new feature: the battery percentage follows the real battery on R36S consoles: Arch R learns each pack's real capacity from a full charge to the low battery power off (instead of the 3200 mAh the device tree declares) and the gauge reads 0% when the pack is empty (an R36S V22 used to show 23% there); RK817 gauge fixes from Chris Morgan's V2 series (state of charge at boot, recalibration after sleep) (#74, #75);
+- [system] fix A and B swapped in the launcher on eeclone clones with an old overlay: the clone device tree now reports the R36S pad identity;
+
 ## 20261130.10 (2026-11-30)
 - [system] fix R36S consoles powering off from heat under heavy load: the CPU thermal control now uses power_allocator, which holds the chip near 82 C instead of letting it reach the 115 C shutdown;
 - [system] fix ports that need liblz4 at run time (NextOS Stardew Valley): the shared library now ships;
