@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261130.10 (2026-11-30)
+- [system] fix R36S consoles powering off from heat under heavy load: the CPU thermal control now uses power_allocator, which holds the chip near 82 C instead of letting it reach the 115 C shutdown;
+- [system] fix ports that need liblz4 at run time (NextOS Stardew Valley): the shared library now ships;
+- [system] fix boot scripts timing out on slow SD cards (limit raised from 60 s to 120 s);
+
 ## 20261130.9 (2026-11-30)
 - [system] fix updates stopping halfway (not overwriting dir with file /roms) on consoles where a port had turned /roms into a folder; the link comes back at boot and before installing, and the folder's files go to the ROMs partition;
 
