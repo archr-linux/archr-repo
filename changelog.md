@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.5 (2026-12-02)
+- [system] fix consoles crashing when the GPU power domain does not answer (failed to get ack on domain): the error now reaches the driver (backported pmdomain fixes); Mesa Panfrost: GPU reset right after a bus fault instead of a 500 ms wait per job, and the GPU kept powered while a job timeout is handled; linux 28;
+
 ## 20261202.4 (2026-12-02)
 - [launcher] fix the shelves (Ellegance's Home) and the Library grid showing a text card instead of the console picture for every system past the twelfth (NES, Neo Geo Pocket, PC Engine and more on consoles with many systems); launcher 0.9.2;
 
