@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.6 (2026-12-02)
+- [system] LibMali Next: the GPU raises its clock as soon as a game needs it, also in the auto GPU mode (devfreq thresholds 40/10 instead of 90/5); mali-bifrost 4;
+
 ## 20261202.5 (2026-12-02)
 - [system] fix consoles crashing when the GPU power domain does not answer (failed to get ack on domain): the error now reaches the driver (backported pmdomain fixes); Mesa Panfrost: GPU reset right after a bus fault instead of a 500 ms wait per job, and the GPU kept powered while a job timeout is handled; linux 28;
 
