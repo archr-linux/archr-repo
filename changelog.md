@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202 (2026-12-02)
+> **Vulkan on LibMali Next** The R36S family gets the newer Mali driver: OpenGL ES 3.2 and Vulkan 1.3 together, so PPSSPP can use Vulkan without switching to Mesa Panfrost.
+- [system] new feature: LibMali Next GPU driver on the R36S family: the Mali-G31 64-bit user driver g29p1 (OpenGL ES 3.2 and Vulkan 1.3) with Arm's Bifrost kernel driver r54p3; a Vulkan window layer for Wayland lets PPSSPP and other Vulkan programs run on it too, not only on Mesa Panfrost; 32-bit programs keep the g24p0 driver;
+- [launcher] the GPU driver choice names the drivers: LibMali Next and Mesa Panfrost; the renderer row offers Vulkan on LibMali Next too; launcher 0.9.0;
+- [system] fix the launcher crashing on start with the new Mali driver on consoles whose image left an old libmali file behind: the GPU driver service removes it;
+- [system] fix updates downloading every package twice: an update now installs what it downloaded, so a connection drop between download and install no longer leaves it half done (takes effect from the next update on);
+
 ## 20261201.1 (2026-12-01)
 - [launcher] fix: a saved Wi-Fi network joins with its stored password instead of asking for it again;
 - [launcher] fix: on the R45H the internal Wi-Fi is no longer reported as a busy USB port;
