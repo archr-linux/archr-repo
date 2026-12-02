@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.7 (2026-12-02)
+- [system] RK3326 memory at 666 MHz instead of 528 (about 20% more bandwidth, God of War PSP 23 to 25.5 fps); a console that cannot take it goes back to 528 by itself after two failed boots; linux 29, archr 110;
+
 ## 20261202.6 (2026-12-02)
 - [system] LibMali Next: the GPU raises its clock as soon as a game needs it, also in the auto GPU mode (devfreq thresholds 40/10 instead of 90/5); mali-bifrost 4;
 
