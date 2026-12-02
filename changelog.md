@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.4 (2026-12-02)
+- [launcher] fix the shelves (Ellegance's Home) and the Library grid showing a text card instead of the console picture for every system past the twelfth (NES, Neo Geo Pocket, PC Engine and more on consoles with many systems); launcher 0.9.2;
+
 ## 20261202.3 (2026-12-02)
 - [system] fix ports whose script runs with set -u (Yakumo) stopping at once with an unbound variable in PortMaster's control.txt;
 
