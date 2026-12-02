@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.1 (2026-12-02)
+- [system] new feature: glthread on the Mesa Panfrost driver for every OpenGL program: OpenGL work runs on its own CPU core (Flycast in RetroArch 34 -> 56 fps on the R36S, PPSSPP in OpenGL slightly faster); LibMali Next is not affected;
+
 ## 20261202 (2026-12-02)
 > **Vulkan on LibMali Next** The R36S family gets the newer Mali driver: OpenGL ES 3.2 and Vulkan 1.3 together, so PPSSPP can use Vulkan without switching to Mesa Panfrost.
 - [system] new feature: LibMali Next GPU driver on the R36S family: the Mali-G31 64-bit user driver g29p1 (OpenGL ES 3.2 and Vulkan 1.3) with Arm's Bifrost kernel driver r54p3; a Vulkan window layer for Wayland lets PPSSPP and other Vulkan programs run on it too, not only on Mesa Panfrost; 32-bit programs keep the g24p0 driver;
