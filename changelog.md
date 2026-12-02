@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.9 (2026-12-02)
+- [system] fix ports on the second card that look for PortMaster in their own folder (pm_finish: command not found): they find Arch R's;
+
 ## 20261202.8 (2026-12-02)
 - [system] updates: a package with kernel modules (GPU, Wi-Fi) asks for a restart;
 - [system] fix USB Wi-Fi adapter that fails every join after a restart: re-plugged in software and reconnects;
