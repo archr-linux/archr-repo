@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.3 (2026-12-02)
+- [system] fix ports whose script runs with set -u (Yakumo) stopping at once with an unbound variable in PortMaster's control.txt;
+
+## 20261202.2 (2026-12-02)
+- [launcher] fix Ellegance (and themes without their own pictures) showing a text card instead of a console picture for 22 systems: 3DO, Lynx, Atari 800, C64, CD-i, Channel F, Famicom Disk System, Game & Watch, Intellivision, Mega Duck, Odyssey 2, PC-FX, Super Cassette Vision, Sega 32X, SG-1000, Supervision, Vectrex, VIC-20, Virtual Boy, WonderSwan and WonderSwan Color, ZX81 (Evan Amos photos, Wikimedia Commons); launcher 0.9.1;
+
 ## 20261202.1 (2026-12-02)
 - [system] new feature: glthread on the Mesa Panfrost driver for every OpenGL program: OpenGL work runs on its own CPU core (Flycast in RetroArch 34 -> 56 fps on the R36S, PPSSPP in OpenGL slightly faster); LibMali Next is not affected;
 
