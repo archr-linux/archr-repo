@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.10 (2026-12-02)
+- [system] fix a port copied without its runtime (Stardew Valley without mono): it is downloaded even on a PortMaster never opened;
+
 ## 20261202.9 (2026-12-02)
 - [system] fix ports on the second card that look for PortMaster in their own folder (pm_finish: command not found): they find Arch R's;
 
