@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203.6 (2026-12-03)
+- [system] RG43V PRO / RG52 MINI: mpv keeps Vulkan (as before) and gains OpenGL ES; ports that ask for a Wayland OpenGL context, like R36H Media Player, start;
+
+## 20261203.5 (2026-12-03)
+- [system] mpv: Vulkan first on Wayland (less CPU with LibMali); OpenGL ES when Vulkan is not there (Panfrost: 70% CPU instead of 125%);
+
 ## 20261203.4 (2026-12-03)
 - [system] mpv: videos play on the GPU (about 40% less CPU, no dropped frames on the R36S); ports that ask for a Wayland GPU context, like R36H Media Player, start;
 
