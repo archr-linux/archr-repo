@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203.7 (2026-12-03)
+- [system] fix: an update that loses its network halfway (DNS) now says "no network" instead of "install failed", and sends no error report;
+- [system] fix: the card setup at boot no longer stops when many partitions appear at once;
+
 ## 20261203.6 (2026-12-03)
 - [system] RG43V PRO / RG52 MINI: mpv keeps Vulkan (as before) and gains OpenGL ES; ports that ask for a Wayland OpenGL context, like R36H Media Player, start;
 
