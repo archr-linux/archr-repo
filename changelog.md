@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203.4 (2026-12-03)
+- [system] mpv: videos play on the GPU (about 40% less CPU, no dropped frames on the R36S); ports that ask for a Wayland GPU context, like R36H Media Player, start;
+
 ## 20261203.3 (2026-12-03)
 - [system] RG43V PRO / RG52 MINI, Mesa Panfrost 26.3.1-2: glthread and BO cache improvements (MRs 43695, 46174): glmark2 +17%, God of War 50 fps; LibMali Next unchanged;
 
