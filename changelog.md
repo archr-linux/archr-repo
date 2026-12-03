@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203.9 (2026-12-03)
+- [system] RG43V PRO / RG52 MINI, Flycast (standalone): picking Vulkan opens it in Vulkan on LibMali Next; OpenGL stays the default (60 fps both ways in Crazy Taxi and Soulcalibur);
+
+## 20261203.8 (2026-12-03)
+- [system] Flycast (standalone): picking Vulkan in a game's settings opens it in Vulkan on LibMali Next (it went back to OpenGL silently); OpenGL stays the default;
+
 ## 20261203.7 (2026-12-03)
 - [system] fix: an update that loses its network halfway (DNS) now says "no network" instead of "install failed", and sends no error report;
 - [system] fix: the card setup at boot no longer stops when many partitions appear at once;
