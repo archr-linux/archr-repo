@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203 (2026-12-03)
+- [system] fix: the game folders step no longer fails the card setup at boot (and sends an error report) when one folder cannot be made;
+- [system] fix: libbz2.so.1 for ports built on other systems (Ship of Harkinian);
+
 ## 20261202.11 (2026-12-02)
 - [system] RG43V PRO / RG52 MINI: linux 7.3.7; CPU and GPU never under the chip's own minimum voltage (OTP mbist-vmin), speeds unchanged; factory panel power-down waits; GPU at its lowest step before sleep;
 
