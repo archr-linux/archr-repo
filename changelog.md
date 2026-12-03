@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203.1 (2026-12-03)
+- [system] RG43V PRO / RG52 MINI: LibMali Next (Mali g29p1 + kernel driver r54p3): Vulkan 1.3, glmark2 +11%, God of War (PPSSPP) at 60 fps in OpenGL and Vulkan; launcher 0.9.2;
+
 ## 20261203 (2026-12-03)
 - [system] fix: the game folders step no longer fails the card setup at boot (and sends an error report) when one folder cannot be made;
 - [system] fix: libbz2.so.1 for ports built on other systems (Ship of Harkinian);
