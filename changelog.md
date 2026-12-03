@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203.11 (2026-12-03)
+- [system] fix freezes and restarts when a USB Wi-Fi adapter (8188eu, 8821cu, 8812au, 88x2bu, 8814au, 8821au, rt2800usb) drops off or is unplugged;
+
 ## 20261203.10 (2026-12-03)
 - [system] RG43V PRO / RG52 MINI, fix: an update that loses its network halfway says "no network" instead of failing, and sends no error report; the card setup at boot no longer stops when many partitions appear at once;
 - [system] RG43V PRO / RG52 MINI, RetroArch: Flycast without its render thread: same 60 fps with about 4% less CPU;
