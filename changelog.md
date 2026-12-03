@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203.2 (2026-12-03)
+- [system] RG43V PRO / RG52 MINI: thermal control as the factory (power_allocator, 75-85 C, 685 mW): a heavy load is held at about 85 C instead of reaching 100 C, and games keep the CPU and GPU at full speed (God of War 60 fps for 10 min);
+
 ## 20261203.1 (2026-12-03)
 - [system] RG43V PRO / RG52 MINI: LibMali Next (Mali g29p1 + kernel driver r54p3): Vulkan 1.3, glmark2 +11%, God of War (PPSSPP) at 60 fps in OpenGL and Vulkan; launcher 0.9.2;
 
