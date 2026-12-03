@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261203.3 (2026-12-03)
+- [system] RG43V PRO / RG52 MINI, Mesa Panfrost 26.3.1-2: glthread and BO cache improvements (MRs 43695, 46174): glmark2 +17%, God of War 50 fps; LibMali Next unchanged;
+
 ## 20261203.2 (2026-12-03)
 - [system] RG43V PRO / RG52 MINI: thermal control as the factory (power_allocator, 75-85 C, 685 mW): a heavy load is held at about 85 C instead of reaching 100 C, and games keep the CPU and GPU at full speed (God of War 60 fps for 10 min);
 
