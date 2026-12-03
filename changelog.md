@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261202.11 (2026-12-02)
+- [system] RG43V PRO / RG52 MINI: linux 7.3.7; CPU and GPU never under the chip's own minimum voltage (OTP mbist-vmin), speeds unchanged; factory panel power-down waits; GPU at its lowest step before sleep;
+
 ## 20261202.10 (2026-12-02)
 - [system] fix a port copied without its runtime (Stardew Valley without mono): it is downloaded even on a PortMaster never opened;
 - [web] fix pages showing "This page couldn't load" in a tab opened before a site update (overlay generator): the page reloads itself;
