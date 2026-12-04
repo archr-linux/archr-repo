@@ -27,6 +27,14 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261204.4 (2026-12-04)
+- [launcher] new feature: Output resolution per system and per game (launcher 0.11.0); PSP draws at half size by default, the GPU works less and runs cooler;
+- [system] fix the empty PICO-8 Splore entry: it now only shows where the official PICO-8 is installed;
+
+## 20261204.3 (2026-12-04)
+- [launcher] new feature: Settings › Games › Output resolution (full / half) per system and per game on screens 768 lines or more; half draws the game at half size and the display enlarges it, so the GPU works less (PSP is half by default; launcher 0.11.0);
+- [system] fix the empty PICO-8 Splore entry: it now only shows where the official PICO-8 is installed;
+
 ## 20261204.2 (2026-12-04)
 - [system] RG43V PRO / RG52 MINI, fix: a factory reset no longer blocks later updates;
 - [launcher] RG43V PRO / RG52 MINI, new feature (0.10.0): a game that saves no state gets its own low battery warning at 10% and 5%;
