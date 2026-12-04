@@ -28,14 +28,14 @@ entry in the same command).
 -->
 
 ## 20261204.6 (2026-12-04)
-- [launcher] fix the game list: the tracks a disc sheet names (a PS1 Track 02.bin, a CloneCD .img, a Dreamcast .raw) are no longer listed as games; only the .cue, .ccd or .gdi is (launcher 0.11.1);
+- [launcher] RG43V PRO / RG52 MINI, fix the game list: the tracks a disc sheet names (a PS1 Track 02.bin, a CloneCD .img, a Dreamcast .raw) are no longer listed as games; only the .cue, .ccd or .gdi is (launcher 0.11.1);
 
 ## 20261204.5 (2026-12-04)
 - [launcher] fix the game list: the tracks a disc sheet names (a PS1 Track 02.bin, a CloneCD .img, a Dreamcast .raw) are no longer listed as games; only the .cue, .ccd or .gdi is (launcher 0.11.1);
 
 ## 20261204.4 (2026-12-04)
-- [launcher] new feature: Output resolution per system and per game (launcher 0.11.0); PSP draws at half size by default, the GPU works less and runs cooler;
-- [system] fix the empty PICO-8 Splore entry: it now only shows where the official PICO-8 is installed;
+- [launcher] RG43V PRO / RG52 MINI, new feature: Settings › Games › Output resolution (full / half) per system and per game; half draws the game at half size and the display enlarges it, so the GPU works less and runs cooler (PSP is half by default; launcher 0.11.0);
+- [system] RG43V PRO / RG52 MINI, fix the empty PICO-8 Splore entry: it now only shows where the official PICO-8 is installed;
 
 ## 20261204.3 (2026-12-04)
 - [launcher] new feature: Settings › Games › Output resolution (full / half) per system and per game on screens 768 lines or more; half draws the game at half size and the display enlarges it, so the GPU works less (PSP is half by default; launcher 0.11.0);
