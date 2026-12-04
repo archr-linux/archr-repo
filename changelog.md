@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261204.1 (2026-12-04)
+- [launcher] new feature (0.10.0): a game that saves no state gets its own low battery warning at 10% and 5%, to save in the game before the power off;
+
 ## 20261204 (2026-12-04)
 - [system] fix: a factory reset no longer blocks later updates;
 
