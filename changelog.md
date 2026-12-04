@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261204.6 (2026-12-04)
+- [launcher] fix the game list: the tracks a disc sheet names (a PS1 Track 02.bin, a CloneCD .img, a Dreamcast .raw) are no longer listed as games; only the .cue, .ccd or .gdi is (launcher 0.11.1);
+
+## 20261204.5 (2026-12-04)
+- [launcher] fix the game list: the tracks a disc sheet names (a PS1 Track 02.bin, a CloneCD .img, a Dreamcast .raw) are no longer listed as games; only the .cue, .ccd or .gdi is (launcher 0.11.1);
+
 ## 20261204.4 (2026-12-04)
 - [launcher] new feature: Output resolution per system and per game (launcher 0.11.0); PSP draws at half size by default, the GPU works less and runs cooler;
 - [system] fix the empty PICO-8 Splore entry: it now only shows where the official PICO-8 is installed;
