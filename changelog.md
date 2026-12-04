@@ -29,6 +29,7 @@ entry in the same command).
 
 ## 20261203.12 (2026-12-03)
 - [system] fix Dreamcast (Flycast in RetroArch) frame skipping stuttering below 30 fps; it now holds a steady 30 fps;
+- [web] new feature: the overlay generator supports the BatleXP G350 (both screen versions);
 
 ## 20261203.11 (2026-12-03)
 - [system] fix freezes and restarts when a USB Wi-Fi adapter (8188eu, 8821cu, 8812au, 88x2bu, 8814au, 8821au, rt2800usb) drops off or is unplugged;
