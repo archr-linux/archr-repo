@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261204.2 (2026-12-04)
+- [system] RG43V PRO / RG52 MINI, fix: a factory reset no longer blocks later updates;
+- [launcher] RG43V PRO / RG52 MINI, new feature (0.10.0): a game that saves no state gets its own low battery warning at 10% and 5%;
+- [system] RG43V PRO / RG52 MINI, fix: updates no longer download every package twice;
+- [system] RG43V PRO / RG52 MINI, Panfrost: Mesa with Bifrost shader compiler fixes (same speed);
+
 ## 20261204.1 (2026-12-04)
 - [launcher] new feature (0.10.0): a game that saves no state gets its own low battery warning at 10% and 5%, to save in the game before the power off;
 
