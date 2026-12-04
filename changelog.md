@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261204 (2026-12-04)
+- [system] fix: a factory reset no longer blocks later updates;
+
 ## 20261203.12 (2026-12-03)
 - [system] fix Dreamcast (Flycast in RetroArch) frame skipping stuttering below 30 fps; it now holds a steady 30 fps;
 - [web] new feature: the overlay generator supports the BatleXP G350 (both screen versions);
