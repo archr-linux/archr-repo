@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261205.4 (2026-12-05)
+- [system] R36S Soysauce: DraStic, mupen64plus and PPSSPP use the R36S controls (D-pad, stick and the DraStic menu work);
+- [web] DTB generator: Select and FN are no longer swapped on the Soysauce Y3506 V05 batch 2551;
+
 ## 20261205.3 (2026-12-05)
 - [system] RG43V PRO / RG52 MINI, fix games started by other frontends that put the system, core and emulator before the game (-P nes -C nestopia -E retroarch);
 
