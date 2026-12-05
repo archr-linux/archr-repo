@@ -27,6 +27,17 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261205.1 (2026-12-05)
+- [system] RG43V PRO / RG52 MINI, DS games start on DSperate by default (as fast as DraStic, with screen layouts and picture-in-picture); DraStic stays a choice;
+- [system] RG43V PRO / RG52 MINI, fix closing a port with the exit shortcut no longer reports an error;
+- [launcher] RG43V PRO / RG52 MINI, 0.11.2: DSperate saves and BIOS note;
+
+## 20261205 (2026-12-05)
+- [system] Dreamcast starts on Flycast standalone by default (full speed in Soulcalibur and other games that ran slow);
+- [system] new feature: DSperate, a new DS emulator, as a choice per game (Mario Kart DS at full speed on it); DraStic stays the default;
+- [system] fix closing a port with the exit shortcut no longer reports an error;
+- [launcher] 0.11.2: DSperate saves and BIOS note;
+
 ## 20261204.6 (2026-12-04)
 - [launcher] RG43V PRO / RG52 MINI, fix the game list: the tracks a disc sheet names (a PS1 Track 02.bin, a CloneCD .img, a Dreamcast .raw) are no longer listed as games; only the .cue, .ccd or .gdi is (launcher 0.11.1);
 
