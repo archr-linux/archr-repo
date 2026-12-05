@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261205.6 (2026-12-05)
+- [launcher] RG43V PRO / RG52 MINI, the same Dreamcast fix: a game whose system default emulator changed after its core was chosen starts again; launcher 0.11.3;
+
+## 20261205.5 (2026-12-05)
+- [launcher] fix Dreamcast (and any system whose default emulator changed) failing to start when an older core choice was saved; launcher 0.11.3;
+
 ## 20261205.4 (2026-12-05)
 - [system] R36S Soysauce: DraStic, mupen64plus and PPSSPP use the R36S controls (D-pad, stick and the DraStic menu work);
 - [web] DTB generator: Select and FN are no longer swapped on the Soysauce Y3506 V05 batch 2551;
