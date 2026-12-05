@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261205.3 (2026-12-05)
+- [system] RG43V PRO / RG52 MINI, fix games started by other frontends that put the system, core and emulator before the game (-P nes -C nestopia -E retroarch);
+
+## 20261205.2 (2026-12-05)
+- [system] fix games started by other frontends that put the system, core and emulator before the game (-P nes -C nestopia -E retroarch);
+
 ## 20261205.1 (2026-12-05)
 - [system] RG43V PRO / RG52 MINI, DS games start on DSperate by default (as fast as DraStic, with screen layouts and picture-in-picture); DraStic stays a choice;
 - [system] RG43V PRO / RG52 MINI, fix closing a port with the exit shortcut no longer reports an error;
