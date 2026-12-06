@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261206.5 (2026-12-06)
+- [system] fix MSX and MSX 2 games not starting: fMSX is now the default core (needs no BIOS), blueMSX stays as a choice;
+
+## 20261206.4 (2026-12-06)
+- [system] fix MSX and MSX 2 games not starting: fMSX is now the default core (needs no BIOS), blueMSX stays as a choice;
+
 ## 20261206.3 (2026-12-06)
 - [system] PortMaster 2026.11.17, brought up from an older one on its next start;
 - [system] fix PortMaster seeing one analog stick on the RG43V PRO and RG52 MINI;
