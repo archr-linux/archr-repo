@@ -31,6 +31,7 @@ entry in the same command).
 - [system] PortMaster 2026.11.17, brought up from an older one on its next start;
 - [system] fix PortMaster seeing one analog stick on the RG43V PRO and RG52 MINI;
 - [system] fix PortMaster in another language leaving ports and the terminal without a locale;
+- [web] fix the overlay generator's BatleXP G350: it is a clone-type board; flash the clone image, the overlay carries only the screen, and the G350 DTB with its extlinux.conf.g350 are offered for download;
 
 ## 20261206.2 (2026-12-06)
 - [system] PortMaster 2026.11.17; an older PortMaster is brought up to it on its next start;
