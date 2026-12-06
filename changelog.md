@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261206.1 (2026-12-06)
+- [system] RG43V PRO / RG52 MINI, new feature: armGBA and arqGBA as Game Boy Advance, Game Boy and Game Boy Color choices;
+
+## 20261206 (2026-12-06)
+- [system] new feature: armGBA and arqGBA, Game Boy Advance, Game Boy and Game Boy Color cores with an ARM recompiler, as choices in Settings › Games (gpSP and Gambatte stay the defaults);
+
 ## 20261205.8 (2026-12-05)
 - [launcher] RG43V PRO / RG52 MINI, the same BIOS page fix (#77); launcher 0.11.4;
 
