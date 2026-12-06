@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261205.8 (2026-12-05)
+- [launcher] RG43V PRO / RG52 MINI, the same BIOS page fix (#77); launcher 0.11.4;
+
+## 20261205.7 (2026-12-05)
+- [launcher] Settings › Games › BIOS opens on the system chosen in Games and says when it needs no BIOS (it opened on the first system of the list, #77); launcher 0.11.4;
+
 ## 20261205.6 (2026-12-05)
 - [launcher] RG43V PRO / RG52 MINI, the same Dreamcast fix: a game whose system default emulator changed after its core was chosen starts again; launcher 0.11.3;
 
