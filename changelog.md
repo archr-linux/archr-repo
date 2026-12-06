@@ -27,6 +27,15 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261206.3 (2026-12-06)
+- [system] PortMaster 2026.11.17, brought up from an older one on its next start;
+- [system] fix PortMaster seeing one analog stick on the RG43V PRO and RG52 MINI;
+- [system] fix PortMaster in another language leaving ports and the terminal without a locale;
+
+## 20261206.2 (2026-12-06)
+- [system] PortMaster 2026.11.17; an older PortMaster is brought up to it on its next start;
+- [system] fix PortMaster in another language leaving ports and the terminal without a locale ("foot: invalid locale");
+
 ## 20261206.1 (2026-12-06)
 - [system] RG43V PRO / RG52 MINI, new feature: armGBA and arqGBA as Game Boy Advance, Game Boy and Game Boy Color choices;
 
