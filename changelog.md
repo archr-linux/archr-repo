@@ -29,6 +29,7 @@ entry in the same command).
 
 ## 20261207.6 (2026-12-07)
 - [system] new feature (experimental): HDMI on the RK3562 (RG43V PRO, RG52 MINI): picture and sound go to the TV and the built-in screen turns off while the cable is in, as on the stock firmware; not tried on a real TV yet, reports welcome;
+- [flasher] fix cards above 128 GB not listed on Windows and Linux: the limit is now 2 TB on every system (1.4.2, #82);
 
 ## 20261207.5 (2026-12-07)
 - [system] new feature: PlayStation 2 on the RK3562 (RG43V PRO and other AISLPC): ARMSX2 on Vulkan; needs a PS2 BIOS (SCPH*.BIN) in roms/bios;
