@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.10 (2026-12-07)
+- [launcher] fix: RK3562: the low-battery LED blink option shows in Battery and power; launcher 0.12.1;
+
 ## 20261207.9 (2026-12-07)
 - [launcher] fix: the LED section in Battery and power (Power LED, LED color, low-battery blink) shows again; launcher 0.12.1;
 
