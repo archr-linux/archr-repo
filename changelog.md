@@ -27,6 +27,14 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.3 (2026-12-07)
+- [system] fix the screen briefly going back to the default gamma on shutdown and restart (#80);
+- [system] fix the lowest volume steps staying loud before mute: they now fade toward silence, 20 % and up unchanged (#80);
+
+## 20261207.2 (2026-12-07)
+- [system] fix the screen briefly going back to the default gamma on shutdown and restart (#80);
+- [system] fix the lowest volume steps staying loud before mute: they now fade toward silence, 20 % and up unchanged (#80);
+
 ## 20261207.1 (2026-12-07)
 - [launcher] fix module widgets overflowing their band in the Start menu's control style (Ellegance): value on the name's row, detail under the bar (0.11.5, #81);
 
