@@ -27,6 +27,17 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## v3.2.0 (2026-12-07)
+- [system] release 3.2.0: official images for the R36S family and the first Stable image for the AISLPC RG43V PRO and RG52 MINI, with every update since 3.1.2; the clone image boots the BatleXP G350 (extlinux.conf.g350);
+- [system] release 3.2.0: older release images removed from GitHub so nobody flashes an outdated system; their source code stays;
+- [flasher] 1.5.0: new BatleXP G350 option (clone image, switches to extlinux.conf.g350); RG43V PRO 1024x600 removed, AISLPC confirmed there is no such official model;
+
+## 20261207.12 (2026-12-07)
+- [system] RG43V PRO / RG52 MINI, new: Arch R 3.2.0 Stable; consoles that reach this update show v3.2.0 in Settings;
+
+## 20261207.11 (2026-12-07)
+- [system] new: Arch R 3.2.0; consoles that reach this update show v3.2.0 in Settings;
+
 ## 20261207.10 (2026-12-07)
 - [launcher] fix: RK3562: the low-battery LED blink option shows in Battery and power; launcher 0.12.1;
 
