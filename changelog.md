@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.8 (2026-12-07)
+- [system] fix: ArkOS ports that call /usr/local/bin/retroarch (Paprium) start again;
+
 ## 20261207.7 (2026-12-07)
 - [system] new feature: blink the LED while the battery is low, until the charger is plugged in (launcher 0.12.0);
 
