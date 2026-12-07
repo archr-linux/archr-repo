@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261206.6 (2026-12-06)
+- [system] fix N64 standalone controls on the R36S Soysauce (its pad had no button layout);
+
 ## 20261206.5 (2026-12-06)
 - [system] fix MSX and MSX 2 games not starting: fMSX is now the default core (needs no BIOS), blueMSX stays as a choice;
 
