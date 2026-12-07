@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.4 (2026-12-07)
+- [system] new feature: real sleep by default on the RG43V PRO (deep sleep, about 13 mA, wakes with the power button; s2idle after the NPU upscale was used); turning it off in Settings stays off;
+- [system] fix battery reading on the RK3562: upstream rk817 charger fixes (kernel 7.3.7-28);
+
 ## 20261207.3 (2026-12-07)
 - [system] fix the screen briefly going back to the default gamma on shutdown and restart (#80);
 - [system] fix the lowest volume steps staying loud before mute: they now fade toward silence, 20 % and up unchanged (#80);
