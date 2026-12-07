@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.1 (2026-12-07)
+- [launcher] fix module widgets overflowing their band in the Start menu's control style (Ellegance): value on the name's row, detail under the bar (0.11.5, #81);
+
+## 20261207 (2026-12-07)
+- [launcher] fix module widgets overflowing their band in the Start menu's control style (Ellegance): value on the name's row, detail under the bar (0.11.5, #81);
+
 ## 20261206.6 (2026-12-06)
 - [system] fix N64 standalone controls on the R36S Soysauce (its pad had no button layout);
 
