@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.6 (2026-12-07)
+- [system] new feature (experimental): HDMI on the RK3562 (RG43V PRO, RG52 MINI): picture and sound go to the TV and the built-in screen turns off while the cable is in, as on the stock firmware; not tried on a real TV yet, reports welcome;
+
 ## 20261207.5 (2026-12-07)
 - [system] new feature: PlayStation 2 on the RK3562 (RG43V PRO and other AISLPC): ARMSX2 on Vulkan; needs a PS2 BIOS (SCPH*.BIN) in roms/bios;
 - [system] new feature: GameCube, Wii and WiiWare on the RK3562: Dolphin on Vulkan; games in roms/gamecube and roms/wii, Start+Select leaves the game;
