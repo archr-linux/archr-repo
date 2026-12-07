@@ -28,6 +28,7 @@ entry in the same command).
 -->
 
 ## v3.2.0 (2026-12-07)
+> **Arch R 3.2.0** New official images for the R36S family and the first Stable release for the RG43V PRO and RG52 MINI, with PS2 and GameCube on the AISLPC.
 - [system] release 3.2.0: official images for the R36S family and the first Stable image for the AISLPC RG43V PRO and RG52 MINI, with every update since 3.1.2; the clone image boots the BatleXP G350 (extlinux.conf.g350);
 - [system] release 3.2.0: older release images removed from GitHub so nobody flashes an outdated system; their source code stays;
 - [flasher] 1.5.0: new BatleXP G350 option (clone image, switches to extlinux.conf.g350); RG43V PRO 1024x600 removed, AISLPC confirmed there is no such official model;
