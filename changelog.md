@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261208.5 (2026-12-08)
+- [system] fix programs that ask for huge pages (Stockfish, for example) being killed with hundreds of MB free on 1 GB consoles (issue #87);
+
 ## 20261208.4 (2026-12-08)
 - [system] fix consoles that found no updates because their package keyring got broken ("The Arch R package key could not be loaded"): the keyring is made again;
 
