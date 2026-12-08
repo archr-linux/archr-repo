@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261208.4 (2026-12-08)
+- [system] fix consoles that found no updates because their package keyring got broken ("The Arch R package key could not be loaded"): the keyring is made again;
+
 ## 20261208.3 (2026-12-08)
 - [system] R36 Ultra (GR36-MB) support: the original image now carries the eeclone DTB and extlinux.conf.eeclone;
 - [system] fix clones with the external amplifier losing the speaker from the second boot on (headphones still worked);
