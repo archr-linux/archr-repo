@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261208.1 (2026-12-08)
+- [system] RG43V PRO / RG52 MINI, new feature: animated Pixel Odyssey boot screen with the current boot step, from power-on to the launcher;
+
+## 20261208 (2026-12-08)
+> **New boot screen** The Arch R Pixel Odyssey animation now plays from power-on until the launcher, with the current boot step under it.
+- [system] new feature: animated Pixel Odyssey boot screen with the current boot step, from power-on to the launcher;
+
 ## 20261207.17 (2026-12-07)
 - [system] RG43V PRO / RG52 MINI, fix ports that need libtinyxml2.so.10 (Ship of Harkinian HD): it now comes with PortMaster;
 
