@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.14 (2026-12-07)
+- [system] RG43V PRO / RG52 MINI, fix DSperate hotkeys: FN was missing from the controller mapping, so FN + Start (pause menu) and the rest never fired (#85);
+
+## 20261207.13 (2026-12-07)
+- [system] fix DSperate hotkeys on the R36S family: FN was missing from the controller mapping, so FN + Start (pause menu), FN + R1/L1 (layout) and the rest never fired (#85);
+
 ## v3.2.0 (2026-12-07)
 > **Arch R 3.2.0** New official images for the R36S family and the first Stable release for the RG43V PRO and RG52 MINI, with PS2 and GameCube on the AISLPC.
 - [system] release 3.2.0: official images for the R36S family and the first Stable image for the AISLPC RG43V PRO and RG52 MINI, with every update since 3.1.2; the clone image boots the BatleXP G350 (extlinux.conf.g350);
