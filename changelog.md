@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261208.6 (2026-12-08)
+- [system] RG43V PRO / RG52 MINI: an update interrupted by a power cut finishes itself at the next boot, a broken package keyring is made again, and programs asking for huge pages are no longer killed with memory free (issue #87);
+
 ## 20261208.5 (2026-12-08)
 - [system] fix programs that ask for huge pages (Stockfish, for example) being killed with hundreds of MB free on 1 GB consoles (issue #87);
 
