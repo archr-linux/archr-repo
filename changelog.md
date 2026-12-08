@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.17 (2026-12-07)
+- [system] RG43V PRO / RG52 MINI, fix ports that need libtinyxml2.so.10 (Ship of Harkinian HD): it now comes with PortMaster;
+
+## 20261207.16 (2026-12-07)
+- [system] fix ports built on Arch or Debian that need libtinyxml2.so.10 (Ship of Harkinian HD did not start): it now comes with PortMaster;
+
 ## 20261207.15 (2026-12-07)
 - [system] RG43V PRO / RG52 MINI, new feature: Bluetooth on v14 boards (AIC8800 Wi-Fi), whose driver left it off; thanks to doster00 (PR #78); v10 boards (RK915) have no Bluetooth;
 
