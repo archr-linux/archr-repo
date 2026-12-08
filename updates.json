@@ -1,6 +1,37 @@
 {
   "updates": [
     {
+      "id": "20261208.4",
+      "date": "2026-12-08",
+      "size": 687902720,
+      "sha256": "c5fea13d42c155ec29556de8574ca01de31772eb6c5d814dbcb5d0a28dd09d96",
+      "packages": 110,
+      "url": "https://github.com/archr-linux/archr-repo/releases/download/offline/archr-update-20261208.4.tar",
+      "deltas": [
+        {
+          "base": "20261208.3",
+          "size": 1300480,
+          "sha256": "e90263c52b9bd3930c7f3efc553edd610cd2ba5443c3d754e874054bc8840bc4",
+          "packages": 1,
+          "url": "https://github.com/archr-linux/archr-repo/releases/download/offline/archr-update-20261208.4-from-20261208.3.tar"
+        },
+        {
+          "base": "20261207.16",
+          "size": 25415680,
+          "sha256": "24d0bc4d5e8d64ca0f52d9b57fe56eaf6a935c51d1d51243b1e8241392628b35",
+          "packages": 5,
+          "url": "https://github.com/archr-linux/archr-repo/releases/download/offline/archr-update-20261208.4-from-20261207.16.tar"
+        },
+        {
+          "base": "20261206.6",
+          "size": 84387840,
+          "sha256": "0c73378fd73883ca13ef5d541124dcab594916fcdcf365eb8c2eb6da6f00c0d3",
+          "packages": 11,
+          "url": "https://github.com/archr-linux/archr-repo/releases/download/offline/archr-update-20261208.4-from-20261206.6.tar"
+        }
+      ]
+    },
+    {
       "id": "20261208.3",
       "date": "2026-12-08",
       "size": 687902720,
