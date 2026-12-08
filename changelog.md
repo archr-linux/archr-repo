@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261208.2 (2026-12-08)
+- [system] fix the speaker and headphone pop in the menu after some seconds of silence and on the next click: the audio path now stays powered while the console is on (issue #80);
+
 ## 20261208.1 (2026-12-08)
 - [system] RG43V PRO / RG52 MINI, new feature: animated Pixel Odyssey boot screen with the current boot step, from power-on to the launcher;
 
