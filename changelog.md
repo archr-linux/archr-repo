@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261207.15 (2026-12-07)
+- [system] RG43V PRO / RG52 MINI, new feature: Bluetooth on v14 boards (AIC8800 Wi-Fi), whose driver left it off; thanks to doster00 (PR #78); v10 boards (RK915) have no Bluetooth;
+
 ## 20261207.14 (2026-12-07)
 - [system] RG43V PRO / RG52 MINI, fix DSperate hotkeys: FN was missing from the controller mapping, so FN + Start (pause menu) and the rest never fired (#85);
 
