@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261208.3 (2026-12-08)
+- [system] R36 Ultra (GR36-MB) support: the original image now carries the eeclone DTB and extlinux.conf.eeclone;
+- [system] fix clones with the external amplifier losing the speaker from the second boot on (headphones still worked);
+- [system] fix an update interrupted by a power cut leaving the console on a black screen: the next boot finishes it, and a corrupted downloaded package is fetched again;
+- [web] overlay generator: new R36 Ultra option (original image + eeclone DTB), with the boot files to download;
+
 ## 20261208.2 (2026-12-08)
 - [system] fix the speaker and headphone pop in the menu after some seconds of silence and on the next click: the audio path now stays powered while the console is on (issue #80);
 
