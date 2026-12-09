@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.3 (2026-12-09)
+- [system] fix .m3u playlists saved with a UTF-8 BOM (Windows Notepad) failing to open the first disc;
+
+## 20261209.2 (2026-12-09)
+- [system] fix .m3u playlists saved with a UTF-8 BOM (Windows Notepad) failing to open the first disc;
+
 ## 20261209.1 (2026-12-09)
 - [system] fix: a slow DNS answer during an update download is a network problem, not an error (RK3562);
 
