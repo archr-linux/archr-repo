@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.11 (2026-12-09)
+- [system] new: an abrupt boot report says why the power chip last turned the console off and on (power button held, low battery, overheating, or a reset that never cut the power);
+
+## 20261209.10 (2026-12-09)
+- [system] new: an abrupt boot report says why the power chip last turned the console off and on (power button held, low battery, overheating, or a reset that never cut the power);
+
 ## 20261209.9 (2026-12-09)
 - [system] fix RTL8188ETV/8188EUS Wi-Fi dongles dropping the connection by themselves: the driver's own power saving is off;
 
