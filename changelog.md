@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.17 (2026-12-09)
+- [launcher] new feature: a notice before a port opens in compatibility mode (launcher 0.13.0); a port the older compatibility image could not help gets another try;
+
+## 20261209.16 (2026-12-09)
+- [launcher] new feature: a notice before a port opens in compatibility mode, once per port and again when the port is updated (launcher 0.13.0);
+- [system] fix: a port the older compatibility image could not help gets another try with the new one;
+
 ## 20261209.15 (2026-12-09)
 - [system] fix: ports made for other systems find libsndio, libbsd and libmd (#79); the Debian port compatibility layer now carries every library those ports expect;
 
