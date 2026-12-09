@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.5 (2026-12-09)
+- [launcher] fix the Favorites tab of themes with shelves (Ellegance) showing 0 games (launcher 0.12.2, #91);
+
+## 20261209.4 (2026-12-09)
+- [launcher] fix the Favorites tab of themes with shelves (Ellegance) showing 0 games (launcher 0.12.2, #91);
+
 ## 20261209.3 (2026-12-09)
 - [system] fix .m3u playlists saved with a UTF-8 BOM (Windows Notepad) failing to open the first disc;
 
