@@ -27,6 +27,14 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.7 (2026-12-09)
+- [system] fix the clock jumping 10-11 days when another OS shares the card: the RK817 clock chip is read as the Gregorian calendar, and a console updated from an older kernel has its clock moved forward once (#89);
+- [launcher] fix the Wi-Fi status naming the last network chosen by hand instead of the one iwd joined (launcher 0.12.3, #90);
+
+## 20261209.6 (2026-12-09)
+- [system] fix the clock jumping 10-11 days when another OS shares the card: the RK817 clock chip is read as the Gregorian calendar, and a console updated from an older kernel has its clock moved forward once (#89);
+- [launcher] fix the Wi-Fi status naming the last network chosen by hand instead of the one iwd joined (launcher 0.12.3, #90);
+
 ## 20261209.5 (2026-12-09)
 - [launcher] fix the Favorites tab of themes with shelves (Ellegance) showing 0 games (launcher 0.12.2, #91);
 
