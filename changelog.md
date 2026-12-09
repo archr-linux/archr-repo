@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261208.7 (2026-12-08)
+- [system] fix DuckStation (PS1) crashing when leaving a game with the libmali GPU driver: the exit and the save state now finish cleanly;
+
 ## 20261208.6 (2026-12-08)
 - [system] RG43V PRO / RG52 MINI: an update interrupted by a power cut finishes itself at the next boot, a broken package keyring is made again, and programs asking for huge pages are no longer killed with memory free (issue #87);
 
