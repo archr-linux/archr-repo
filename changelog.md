@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.19 (2026-12-09)
+- [system] fix: USB internet mode resolves names; connman hands its DNS to systemd-resolved and no longer takes resolv.conf over (#92);
+
+## 20261209.18 (2026-12-09)
+- [system] fix: USB internet mode resolves names; connman hands its DNS to systemd-resolved and no longer takes resolv.conf over (#92);
+
 ## 20261209.17 (2026-12-09)
 - [launcher] new feature: a notice before a port opens in compatibility mode (launcher 0.13.0); a port the older compatibility image could not help gets another try;
 
