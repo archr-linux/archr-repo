@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.8 (2026-12-09)
+- [system] fix the RG52 MINI's screen shown sideways: the portrait panel is turned for the interface (fbcon=rotate:1), from the first boot after the update;
+
 ## 20261209.7 (2026-12-09)
 - [system] fix the clock jumping 10-11 days when another OS shares the card: the RK817 clock chip is read as the Gregorian calendar, and a console updated from an older kernel has its clock moved forward once (#89);
 - [launcher] fix the Wi-Fi status naming the last network chosen by hand instead of the one iwd joined (launcher 0.12.3, #90);
