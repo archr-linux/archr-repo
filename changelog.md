@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.9 (2026-12-09)
+- [system] fix RTL8188ETV/8188EUS Wi-Fi dongles dropping the connection by themselves: the driver's own power saving is off;
+
 ## 20261209.8 (2026-12-09)
 - [system] fix the RG52 MINI's screen shown sideways: the portrait panel is turned for the interface (fbcon=rotate:1), from the first boot after the update;
 
