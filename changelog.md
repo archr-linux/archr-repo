@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.13 (2026-12-09)
+- [system] fix a USB Wi-Fi adapter staying off until a reboot after the USB port dropped (for example when the charger is unplugged): it is probed again by itself;
+
+## 20261209.12 (2026-12-09)
+- [system] fix a USB Wi-Fi adapter staying off until a reboot after the USB port dropped (for example when the charger is unplugged): it is probed again by itself;
+
 ## 20261209.11 (2026-12-09)
 - [system] new: an abrupt boot report says why the power chip last turned the console off and on (power button held, low battery, overheating, or a reset that never cut the power);
 
