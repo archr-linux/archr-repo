@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.20 (2026-12-09)
+- [system] fix: on a worn battery the percentage falls to the real level near empty instead of staying at 20-35% until the console dies (kernel: rk817 rested voltage);
+
 ## 20261209.19 (2026-12-09)
 - [system] fix: USB internet mode resolves names; connman hands its DNS to systemd-resolved and no longer takes resolv.conf over (#92);
 
