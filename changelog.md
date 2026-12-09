@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.15 (2026-12-09)
+- [system] fix: ports made for other systems find libsndio, libbsd and libmd (#79); the Debian port compatibility layer now carries every library those ports expect;
+
+## 20261209.14 (2026-12-09)
+- [system] fix: ports made for other systems find libsndio, libbsd and libmd (GTA SA for the BatleXP G350, #79);
+- [system] new feature: the Debian port compatibility layer now carries every library ports for other systems expect;
+
 ## 20261209.13 (2026-12-09)
 - [system] fix a USB Wi-Fi adapter staying off until a reboot after the USB port dropped (for example when the charger is unplugged): it is probed again by itself;
 
