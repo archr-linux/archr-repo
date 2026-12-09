@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261209.1 (2026-12-09)
+- [system] fix: a slow DNS answer during an update download is a network problem, not an error (RK3562);
+
+## 20261209 (2026-12-09)
+- [system] fix: a slow DNS answer during an update download is a network problem, not an error;
+
 ## 20261208.7 (2026-12-08)
 - [system] fix DuckStation (PS1) crashing when leaving a game with the libmali GPU driver: the exit and the save state now finish cleanly;
 
