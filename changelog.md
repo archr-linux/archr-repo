@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261210.5 (2026-12-10)
+- [launcher] fix: the launcher no longer runs out of memory with the Canvas theme (RG43V PRO, 0.13.2);
+
+## 20261210.4 (2026-12-10)
+- [launcher] fix: the launcher no longer runs out of memory with the Canvas theme (a tall drawing is drawn within its size, 0.13.2);
+
 ## 20261210.3 (2026-12-10)
 - [system] fix: ports start with the current PortMaster, tools on the second card show up, quieter port reports (RG43V PRO, archr 131);
 
