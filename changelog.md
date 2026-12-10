@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261210.1 (2026-12-09)
+- [launcher] new feature: a memory black box in the launcher for the next out-of-memory report (launcher 0.13.1); kernel lockup detectors on from the start of boot;
+
+## 20261210 (2026-12-09)
+- [system] fix: a hang no longer leaves R36S clones with a black screen; a frozen system restarts the console through the RK817 power chip (kernel 35);
+- [launcher] new feature: a memory black box in the launcher for the next out-of-memory report (launcher 0.13.1);
+
 ## 20261209.20 (2026-12-09)
 - [system] fix: on a worn battery the percentage falls to the real level near empty instead of staying at 20-35% until the console dies (kernel: rk817 rested voltage);
 
