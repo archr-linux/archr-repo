@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261210.7 (2026-12-10)
+- [system] fix: Conker's Bad Fur Day (N64) opens with the glide64mk2 video plugin; GLideN64 closed it a few seconds in;
+
+## 20261210.6 (2026-12-10)
+- [system] fix: Conker's Bad Fur Day (N64) opens with the glide64mk2 video plugin; GLideN64 closed it a few seconds in;
+
 ## 20261210.5 (2026-12-10)
 - [launcher] fix: the launcher no longer runs out of memory with the Canvas theme (RG43V PRO, 0.13.2);
 
