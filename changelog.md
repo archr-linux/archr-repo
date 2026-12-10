@@ -27,6 +27,15 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261210.3 (2026-12-10)
+- [system] fix: ports start with the current PortMaster, tools on the second card show up, quieter port reports (RG43V PRO, archr 131);
+
+## 20261210.2 (2026-12-10)
+- [system] fix: ports start with the current PortMaster even if its app was never opened;
+- [system] fix: tools on the second SD card show up in the tools menu;
+- [system] fix: error reports no longer flag ports that worked;
+- [system] fix: the Debian compatibility mode is no longer turned on for a port that only failed for lack of internet;
+
 ## 20261210.1 (2026-12-09)
 - [launcher] new feature: a memory black box in the launcher for the next out-of-memory report (launcher 0.13.1); kernel lockup detectors on from the start of boot;
 
