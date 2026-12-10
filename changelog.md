@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261210.9 (2026-12-10)
+- [system] DSperate (NDS) updated to v4.4.2; cheats are read from /storage/roms/cheats/nds/usrcheat.dat (folder created for you), and next to the game still works;
+
+## 20261210.8 (2026-12-10)
+- [system] DSperate (NDS) updated to v4.4.2; cheats are read from /storage/roms/cheats/nds/usrcheat.dat (folder created for you), and next to the game still works;
+
 ## 20261210.7 (2026-12-10)
 - [system] fix: Conker's Bad Fur Day (N64) opens with the glide64mk2 video plugin; GLideN64 closed it a few seconds in;
 
