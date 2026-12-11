@@ -29,6 +29,7 @@ entry in the same command).
 
 ## 20261211.2 (2026-12-11)
 - [system] battery: the learned capacity now counts a cycle played in sessions with power-offs between them; the counter the kernel picks again at boot no longer drops the cycle when the console was not charged while off (#99);
+- [web] docs: PortMaster page explains how to install a runtime on a console without internet, through PortMaster's own runtimes page (#100);
 
 ## 20261211.1 (2026-12-11)
 - [system] error reports: a service that fails once and comes back by itself a few seconds later (the screen colour service when the display restarts) no longer sends a report;
