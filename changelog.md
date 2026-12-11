@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261210.13 (2026-12-10)
+- [system] fix: fMSX (MSX) no longer closes at start when the saved state comes from another core or another model/RAM setting; that state is skipped and the game starts fresh;
+
+## 20261210.12 (2026-12-10)
+- [system] fix: fMSX (MSX) no longer closes at start when the saved state comes from another core or another model/RAM setting; that state is skipped and the game starts fresh;
+- [web] overlay generator: R36S Soysauce warns that a card flashed with balenaEtcher or Rufus needs extlinux.conf.soysauce copied over extlinux.conf (the Flasher does it); same note in the offline generator and the install guide;
+
 ## 20261210.11 (2026-12-10)
 - [system] fix: Nintendo DS games packed as .7z open in DSperate (they stopped on a white screen); the save stays beside the .7z (#97);
 
