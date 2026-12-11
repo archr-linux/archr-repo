@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261211.6 (2026-12-11)
+- [system] DSperate (NDS) 4.5.0: RESET restarts the running game, POWER CYCLE goes back to the console menu, new DS-style anti-aliasing on the Vulkan raster; same speed as 4.4.2 in our tests; the layout fix stays;
+
+## 20261211.5 (2026-12-11)
+- [system] DSperate (NDS) 4.5.0: RESET restarts the running game, POWER CYCLE goes back to the console menu, new DS-style anti-aliasing on the Vulkan raster; same speed as 4.4.2 in our tests; the layout fix stays;
+
 ## 20261211.4 (2026-12-11)
 - [system] DSperate (NDS): loading a save state keeps the layout you chose; LAYOUT FROM STATES in the pause menu brings the old behaviour back (temporary patch until DSperate issue #53);
 
