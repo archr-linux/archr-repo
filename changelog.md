@@ -27,6 +27,14 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261211.12 (2026-12-11)
+- [system] updates no longer get stuck on files the package database lost track of: they are overwritten in place, with a copy kept; error reports hide the Arch Player's Spotify secrets;
+- [launcher] fix: a gamelist.xml saved with a byte order mark (Skraper) was cut when a game started, and the system lost its metadata and artwork (#104);
+
+## 20261211.11 (2026-12-11)
+- [system] updates no longer get stuck on files the package database lost track of: they are overwritten in place, with a copy kept; error reports hide the Arch Player's Spotify secrets;
+- [launcher] fix: a gamelist.xml saved with a byte order mark (Skraper) was cut when a game started, and the system lost its metadata and artwork (#104);
+
 ## 20261211.10 (2026-12-11)
 - [system] PPSSPP 2.0 upstream fixes: crash on stencil reads past the end of memory, crash when leaving NPDRM demos, PMP video double free, framebuffers kept a little longer, menu sliders keep focus with a gamepad, PPGe font fix;
 - [web] new option in the overlay generator: internal Wi-Fi on LDO9 (R36XX);
