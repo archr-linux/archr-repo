@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261211.1 (2026-12-11)
+- [system] error reports: a service that fails once and comes back by itself a few seconds later (the screen colour service when the display restarts) no longer sends a report;
+
+## 20261211 (2026-12-11)
+- [system] error reports: a service that fails once and comes back by itself a few seconds later (the screen colour service when the display restarts) no longer sends a report;
+
 ## 20261210.15 (2026-12-10)
 - [system] a port that fails now says why on the screen, as the port's own error: a library it lacks (named) or its own failure line, instead of "the game ended with an error (1)"; error reports keep every section when a port script looks like a secret;
 
