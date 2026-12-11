@@ -29,6 +29,7 @@ entry in the same command).
 
 ## 20261211.10 (2026-12-11)
 - [system] PPSSPP 2.0 upstream fixes: crash on stencil reads past the end of memory, crash when leaving NPDRM demos, PMP video double free, framebuffers kept a little longer, menu sliders keep focus with a gamepad, PPGe font fix;
+- [web] new option in the overlay generator: internal Wi-Fi on LDO9 (R36XX);
 
 ## 20261211.9 (2026-12-11)
 - [system] PPSSPP 2.0 upstream fixes: crash on stencil reads past the end of memory, crash when leaving NPDRM demos, PMP video double free, framebuffers kept a little longer, menu sliders keep focus with a gamepad, PPGe font fix;
