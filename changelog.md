@@ -27,6 +27,20 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261211.10 (2026-12-11)
+- [system] PPSSPP 2.0 upstream fixes: crash on stencil reads past the end of memory, crash when leaving NPDRM demos, PMP video double free, framebuffers kept a little longer, menu sliders keep focus with a gamepad, PPGe font fix;
+
+## 20261211.9 (2026-12-11)
+- [system] PPSSPP 2.0 upstream fixes: crash on stencil reads past the end of memory, crash when leaving NPDRM demos, PMP video double free, framebuffers kept a little longer, menu sliders keep focus with a gamepad, PPGe font fix;
+
+## 20261211.8 (2026-12-11)
+- [system] PPSSPP 2.0 (standalone and RetroArch core): the slowdown since 1.20.4 is fixed: the update refreshes PPSSPP's interface files and a missing buttons.svg no longer rebuilds the interface every frame (God of War back to full speed);
+- [system] ports missing a runtime offline point to PortMaster's runtime page;
+
+## 20261211.7 (2026-12-11)
+- [system] PPSSPP 2.0 (standalone and RetroArch core): the slowdown since 1.20.4 is fixed: the update refreshes PPSSPP's interface files and a missing buttons.svg no longer rebuilds the interface every frame (God of War back to full speed);
+- [system] ports missing a runtime offline point to PortMaster's runtime page;
+
 ## 20261211.6 (2026-12-11)
 - [system] DSperate (NDS) 4.5.0: RESET restarts the running game, POWER CYCLE goes back to the console menu, new DS-style anti-aliasing on the Vulkan raster; same speed as 4.4.2 in our tests; the layout fix stays;
 
