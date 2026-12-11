@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261211.2 (2026-12-11)
+- [system] battery: the learned capacity now counts a cycle played in sessions with power-offs between them; the counter the kernel picks again at boot no longer drops the cycle when the console was not charged while off (#99);
+
 ## 20261211.1 (2026-12-11)
 - [system] error reports: a service that fails once and comes back by itself a few seconds later (the screen colour service when the display restarts) no longer sends a report;
 
