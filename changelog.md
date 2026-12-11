@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261211.4 (2026-12-11)
+- [system] DSperate (NDS): loading a save state keeps the layout you chose; LAYOUT FROM STATES in the pause menu brings the old behaviour back (temporary patch until DSperate issue #53);
+
+## 20261211.3 (2026-12-11)
+- [system] DSperate (NDS): loading a save state keeps the layout you chose; LAYOUT FROM STATES in the pause menu brings the old behaviour back (temporary patch until DSperate issue #53);
+
 ## 20261211.2 (2026-12-11)
 - [system] battery: the learned capacity now counts a cycle played in sessions with power-offs between them; the counter the kernel picks again at boot no longer drops the cycle when the console was not charged while off (#99);
 - [web] docs: PortMaster page explains how to install a runtime on a console without internet, through PortMaster's own runtimes page (#100);
