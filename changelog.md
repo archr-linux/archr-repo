@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261210.15 (2026-12-10)
+- [system] a port that fails now says why on the screen, as the port's own error: a library it lacks (named) or its own failure line, instead of "the game ended with an error (1)"; error reports keep every section when a port script looks like a secret;
+
+## 20261210.14 (2026-12-10)
+- [system] a port that fails now says why on the screen, as the port's own error: a library it lacks (named) or its own failure line, instead of "the game ended with an error (1)"; error reports keep every section when a port script looks like a secret;
+
 ## 20261210.13 (2026-12-10)
 - [system] fix: fMSX (MSX) no longer closes at start when the saved state comes from another core or another model/RAM setting; that state is skipped and the game starts fresh;
 
