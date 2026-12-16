@@ -1,0 +1,46 @@
+# The store catalogue (store-index/build.mjs), rebuilt every hour and kept
+# alone on the "store" branch: the launcher reads
+# https://raw.githubusercontent.com/archr-linux/archr-repo/store/index.json
+# instead of spending each console's 60 unauthenticated API calls an hour.
+name: store-index
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: store-index
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node store-index/build.mjs "$RUNNER_TEMP/index.json"
+      - name: Publish when it changed
+        run: |
+          set -e
+          if git fetch -q --depth 1 origin store 2>/dev/null &&
+             git show FETCH_HEAD:index.json > "$RUNNER_TEMP/old.json" 2>/dev/null &&
+             cmp -s "$RUNNER_TEMP/old.json" "$RUNNER_TEMP/index.json"; then
+            echo "unchanged"; exit 0
+          fi
+          dir="$RUNNER_TEMP/store"
+          git init -q "$dir"
+          cp "$RUNNER_TEMP/index.json" "$dir/index.json"
+          cd "$dir"
+          git config user.name "archr-store-index"
+          git config user.email "archr-store-index@users.noreply.github.com"
+          git add index.json
+          git commit -q -m "store index"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/store
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
