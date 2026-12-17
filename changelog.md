@@ -31,6 +31,7 @@ entry in the same command).
 - [web] refresh the launcher guide and English screenshots for Ellegance, including the game grid and module store;
 - [web] preview Ellegance on the R36S, AISLPC RG43V PRO and RG52 MINI from the home page;
 - [web] fix: browsers kept the old screenshots for up to 30 days; pictures now revalidate every 10 minutes;
+- [web] fix: Under the hood shows the RK3326 and RK3562 numbers the system runs at today;
 
 ## 20261211.12 (2026-12-11)
 - [system] updates no longer get stuck on files the package database lost track of: they are overwritten in place, with a copy kept; error reports hide the Arch Player's Spotify secrets;
