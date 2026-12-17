@@ -1,6 +1,6 @@
-# Arch R changelog
+# ArcherOS changelog
 
-Every change to the system, the launcher, the Arch R Flasher and arch-r.io,
+Every change to the system, the launcher, the ArcherOS Flasher and arch-r.io,
 newest first. The site shows it at https://arch-r.io/changelog/.
 
 <!--
@@ -26,6 +26,10 @@ Newest block first; dates never go up further down. Add entries with
 highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
+
+## site (2026-12-16)
+- [web] refresh the launcher guide and English screenshots for Ellegance, including the game grid and module store;
+- [web] preview Ellegance on the R36S, AISLPC RG43V PRO and RG52 MINI from the home page;
 
 ## 20261211.12 (2026-12-11)
 - [system] updates no longer get stuck on files the package database lost track of: they are overwritten in place, with a copy kept; error reports hide the Arch Player's Spotify secrets;
