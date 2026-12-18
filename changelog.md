@@ -27,6 +27,14 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261218.6 (2026-12-18)
+- [system] fix the brightness shortcut not working on the first boot of a new image;
+
+## 20261218.5 (2026-12-18)
+> **Wi-Fi on fresh 3.3.0 cards** A card written with the 3.3.0 image could not join a new Wi-Fi network; this update fixes it, and the offline update works without a network.
+- [system] fix Wi-Fi not joining a new network on USB adapters that keep iwd scanning (AIC8800DC);
+- [system] fix the brightness shortcut not working on the first boot of a new image;
+
 ## 20261218.4 (2026-12-18)
 - [system] fix RetroAchievements offline queue failing to start;
 
