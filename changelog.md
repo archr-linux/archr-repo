@@ -34,6 +34,7 @@ entry in the same command).
 - [flasher] 1.7.0: new ArcherOS look; the console picture follows the model you choose; RG43H PRO under AISLPC; AISLPC cards no longer show a screen resolution;
 - [flasher] 1.7.0: fix: the progress spinner kept restarting while writing instead of turning;
 - [flasher] 1.7.0: Android version in testing (arm64, needs a USB-OTG card reader): writes and verifies the card and recovers from USB transfer errors;
+- [web] AISLPC pages say the image left beta in 3.2.0 and add the RG43H PRO (profile, boot file and Flasher 1.7.0);
 
 ## 20261217.2 (2026-12-17)
 - [system] RG43V PRO / RG52 MINI, Arch R is now ArcherOS on the boot screen, in Tools and over USB and network shares;
