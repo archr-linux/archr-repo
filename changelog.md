@@ -27,6 +27,15 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261218.2 (2026-12-17)
+- [system] RG43V PRO / RG52 MINI, fix: PortMaster downloaded the same update again every time it opened after a port that uses /opt/system/Tools (#107, thanks doster00);
+- [system] RG43V PRO / RG52 MINI, fix: USB file transfer (MTP) stopped a second after being turned on from Settings (#108, thanks doster00);
+
+## 20261218.1 (2026-12-17)
+- [system] fix: PortMaster downloaded the same update again every time it opened after a port that uses /opt/system/Tools (#107, thanks doster00);
+- [system] fix: USB file transfer (MTP) stopped a second after being turned on from Settings (#108, thanks doster00);
+- [web] home page: RG43H PRO in the console preview and in the device lists;
+
 ## v3.3.0 (2026-12-17)
 > **ArcherOS 3.3.0** Arch R is now ArcherOS: new images with Archer Player, a Nintendo 3DS core, a quicker R36S start and offline RetroAchievements (pilot).
 - [system] release 3.3.0: Arch R is now ArcherOS; official images for the R36S family and the AISLPC RG43V PRO and RG52 MINI with every update since 3.2.0, Archer Player, the Nintendo 3DS core, the offline RetroAchievements pilot and the Arrow Strike boot animation;
