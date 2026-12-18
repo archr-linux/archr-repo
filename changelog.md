@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261218.7 (2026-12-18)
+> **Vulkan for 32-bit ports** 32-bit programs and ports on the R36S and its clones can now use Vulkan 1.3 on the Mali-G31, and 32-bit GLES moves to the same g29p1 driver as 64-bit.
+- [system] new feature: Vulkan for 32-bit programs on the RK3326 (Mali-G31): the 32-bit libmali is now g29p1, like the 64-bit one, with Vulkan 1.3 and the Wayland WSI layer;
+- [system] fix the 32-bit g29p1 driver crashing in vkCreateInstance and the GLSL linker (build-id pointer left by patchelf);
+
 ## 20261218.6 (2026-12-18)
 - [system] fix the brightness shortcut not working on the first boot of a new image;
 
