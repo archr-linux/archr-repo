@@ -27,6 +27,73 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## v3.3.0 (2026-12-17)
+> **ArcherOS 3.3.0** Arch R is now ArcherOS: new images with Archer Player, a Nintendo 3DS core, a quicker R36S start and offline RetroAchievements (pilot).
+- [system] release 3.3.0: Arch R is now ArcherOS; official images for the R36S family and the AISLPC RG43V PRO and RG52 MINI with every update since 3.2.0, Archer Player, the Nintendo 3DS core, the offline RetroAchievements pilot and the Arrow Strike boot animation;
+- [system] release 3.3.0: the AISLPC image adds an RG43H PRO profile for user testing; it has not been tested on a real RG43H PRO yet;
+- [flasher] 1.7.0: new ArcherOS look; the console picture follows the model you choose; RG43H PRO under AISLPC; AISLPC cards no longer show a screen resolution;
+- [flasher] 1.7.0: fix: the progress spinner kept restarting while writing instead of turning;
+- [flasher] 1.7.0: Android version in testing (arm64, needs a USB-OTG card reader): writes and verifies the card and recovers from USB transfer errors;
+
+## 20261217.2 (2026-12-17)
+- [system] RG43V PRO / RG52 MINI, Arch R is now ArcherOS on the boot screen, in Tools and over USB and network shares;
+- [system] RG43V PRO / RG52 MINI, the new Arrow Strike boot animation keeps moving while the system loads;
+- [system] RG43V PRO / RG52 MINI, less work before the launcher opens, especially during display setup and HDMI audio detection;
+- [system] RG43V PRO / RG52 MINI, boot profile updates keep the active display and custom boot options;
+- [launcher] RG43V PRO / RG52 MINI, open Archer Player from Apps or the carousel for music, video, internet radio and IPTV. It replaces GMU;
+- [launcher] RG43V PRO / RG52 MINI, press L3+R3 to control playback over a running game, or Select+X for the RetroArch quick menu;
+- [system] RG43V PRO / RG52 MINI, RetroArch clears the old L3+R3 menu shortcut once and keeps other custom bindings;
+- [launcher] RG43V PRO / RG52 MINI, live radio and IPTV retry the same station or channel when Wi-Fi comes back;
+- [launcher] RG43V PRO / RG52 MINI, Archer Player also has a file manager, archive extraction and PIN-protected Wi-Fi transfers;
+- [launcher] RG43V PRO / RG52 MINI, Archer Player adds news, football scores, weather and optional Smart Life controls;
+- [launcher] RG43V PRO / RG52 MINI, connect Spotify to Archer Player with Premium and your own Soloist key;
+- [launcher] RG43V PRO / RG52 MINI, the stick calibration dot and trail now reflect gain and radial dead zone settings;
+- [launcher] RG43V PRO / RG52 MINI, the theme and module stores check the project catalogue before contacting GitHub;
+- [launcher] RG43V PRO / RG52 MINI, the Information screen now shows the ArcherOS name and logo;
+- [system] RG43V PRO / RG52 MINI, error reports now include the Archer Player playback log;
+- [system] RG43V PRO / RG52 MINI, updates preserve the system ID (machine-id) so earlier boot logs stay available;
+- [system] RG43V PRO / RG52 MINI, a separate RG43H PRO profile adds left stick mapping, charging and low-battery LEDs and PortMaster support for user testing;
+- [system] RG43V PRO / RG52 MINI, new Nintendo 3DS core (Azahar, andr36oid build) in roms/3ds, Vulkan only;
+- [launcher] RG43V PRO / RG52 MINI, Archer Player 0.18.7;
+- [launcher] RG43V PRO / RG52 MINI, pilot: offline RetroAchievements for RetroArch in Casual mode (RAOfflineProxy), off by default;
+- [system] fix: RG52 MINI and RG43H PRO no longer turn on deep sleep automatically (it froze the RG52 MINI); RG43V PRO keeps it;
+- [launcher] RG43V PRO / RG52 MINI, fix: modules could stay closed until the launcher restarted after a slow boot;
+- [system] RG43V PRO / RG52 MINI, fix: games that crash gpSP (GBA) at start reopen once in mGBA;
+- [system] RG43V PRO / RG52 MINI, new: ArcherOS 3.3.0 Stable; consoles that reach this update show v3.3.0 in Settings;
+
+## 20261217.1 (2026-12-17)
+- [system] Arch R is now ArcherOS on the boot screen, in Tools and over USB and network shares;
+- [system] the new Arrow Strike boot animation keeps moving while the system loads;
+- [system] the launcher appeared about 4–6 seconds sooner in R36S boot tests;
+- [system] Wi-Fi keeps saved networks when a scan comes back empty or the Wi-Fi service is busy;
+- [system] a USB Wi-Fi adapter that stops seeing networks gets one automatic recovery attempt per boot;
+- [system] Network now identifies ZTop ZT9101 USB Wi-Fi adapters (350b:9101) and the update installs the driver;
+- [system] fixes for Realtek USB Wi-Fi adapters using rtl8xxxu, RTL8821AU and RTL8851BU;
+- [system] standalone PPSSPP recognises both God of War games by disc ID in ISO, CSO v1 and CHD files;
+- [system] Chains of Olympus and Ghost of Sparta use the andr36oid profile by default, with a 30 fps target, buffer effects and automatic frameskip up to 2. Set psp.framerate_hack30=0 in system.cfg to disable the 30 fps hack;
+- [system] standalone PPSSPP defaults to Vulkan for both God of War games on supported libmali drivers. Your renderer choice takes priority;
+- [system] PPSSPP saves the Vulkan driver cache between runs. Chains of Olympus reopened 4.2 seconds faster on our R36S Soysauce;
+- [launcher] open Archer Player from Apps or the carousel for music, video, internet radio and IPTV. It replaces GMU;
+- [launcher] press L3+R3 to control playback over a running game, or Select+X for the RetroArch quick menu;
+- [system] RetroArch clears the old L3+R3 menu shortcut once and keeps other custom bindings;
+- [launcher] live radio and IPTV retry the same station or channel when Wi-Fi comes back;
+- [launcher] Archer Player also has a file manager, archive extraction and PIN-protected Wi-Fi transfers;
+- [launcher] Archer Player adds news, football scores, weather and optional Smart Life controls;
+- [launcher] connect Spotify to Archer Player with Premium and your own Soloist key;
+- [launcher] the stick calibration dot and trail now reflect gain and radial dead zone settings;
+- [launcher] the theme and module stores check the project catalogue before contacting GitHub;
+- [launcher] the Information screen now shows the ArcherOS name and logo;
+- [system] error reports now include the Archer Player playback log;
+- [system] updates preserve the system ID (machine-id) so earlier boot logs stay available;
+- [system] new Nintendo 3DS core (Azahar, andr36oid build) in roms/3ds, Vulkan only, needs libmali;
+- [launcher] Archer Player 0.18.7;
+- [launcher] pilot: offline RetroAchievements for RetroArch in Casual mode (RAOfflineProxy), off by default;
+- [launcher] new option in Settings › Network: turn off a built-in USB Wi-Fi adapter to free the USB/OTG port;
+- [launcher] fix: modules could stay closed until the launcher restarted after a slow boot;
+- [system] fix: games that crash gpSP (GBA) at start reopen once in mGBA;
+- [web] the changelog shows website-only days like the other blocks: Site as the title, the date underneath;
+- [system] new: ArcherOS 3.3.0; consoles that reach this update show v3.3.0 in Settings;
+
 ## site (2026-12-16)
 - [web] refresh the launcher guide and English screenshots for Ellegance, including the game grid and module store;
 - [web] preview Ellegance on the R36S, AISLPC RG43V PRO and RG52 MINI from the home page;
