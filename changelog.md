@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261218.4 (2026-12-18)
+- [system] fix RetroAchievements offline queue failing to start;
+
+## 20261218.3 (2026-12-18)
+- [system] fix RetroAchievements offline queue failing to start;
+
 ## 20261218.2 (2026-12-17)
 - [system] RG43V PRO / RG52 MINI, fix: PortMaster downloaded the same update again every time it opened after a port that uses /opt/system/Tools (#107, thanks doster00);
 - [system] RG43V PRO / RG52 MINI, fix: USB file transfer (MTP) stopped a second after being turned on from Settings (#108, thanks doster00);
