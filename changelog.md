@@ -27,6 +27,18 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261219.1 (2026-12-19)
+- [system] fix the "Your OS is not supported by PortMaster" warning coming back every few days;
+- [system] DSperate 4.6.0, keeping the SDL audio and layout choices;
+- [system] PCSX-ReARMed: drop the obsolete threaded rendering patches on NEON;
+- [system] ArcherOS 3.3.1: the system reports v3.3.1; new images with every fix since 3.3.0 follow soon;
+
+## 20261219 (2026-12-19)
+- [system] fix the "Your OS is not supported by PortMaster" warning coming back every few days;
+- [system] DSperate 4.6.0, keeping the SDL audio and layout choices;
+- [system] PCSX-ReARMed: drop the obsolete threaded rendering patches on NEON;
+- [system] ArcherOS 3.3.1: the system reports v3.3.1; new images with every fix since 3.3.0 follow soon;
+
 ## 20261218.11 (2026-12-18)
 - [system] fix pacman reporting the package database as badly signed after an offline update: the database signature now goes with the database;
 
