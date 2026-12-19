@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261218.9 (2026-12-18)
+- [system] fix MT7601U USB Wi-Fi adapters staying dead after their firmware hangs (RK3562): the driver reloads it when the adapter comes back;
+
+## 20261218.8 (2026-12-18)
+- [system] fix MT7601U USB Wi-Fi adapters dying mid-session ("send MCU cmd failed: -110"): the driver reloads the firmware when the adapter comes back;
+- [system] new feature: archr-wifi-mcu-guard re-plugs an MT7601U whose firmware hangs, at most three times an hour;
+
 ## 20261218.7 (2026-12-18)
 > **Vulkan for 32-bit ports** 32-bit programs and ports on the R36S and its clones can now use Vulkan 1.3 on the Mali-G31, and 32-bit GLES moves to the same g29p1 driver as 64-bit.
 - [system] new feature: Vulkan for 32-bit programs on the RK3326 (Mali-G31): the 32-bit libmali is now g29p1, like the 64-bit one, with Vulkan 1.3 and the Wayland WSI layer;
