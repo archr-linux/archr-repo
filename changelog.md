@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261218.11 (2026-12-18)
+- [system] fix pacman reporting the package database as badly signed after an offline update: the database signature now goes with the database;
+
+## 20261218.10 (2026-12-18)
+- [system] fix pacman reporting the package database as badly signed after an offline update: the database signature now goes with the database;
+
 ## 20261218.9 (2026-12-18)
 - [system] fix MT7601U USB Wi-Fi adapters staying dead after their firmware hangs (RK3562): the driver reloads it when the adapter comes back;
 
