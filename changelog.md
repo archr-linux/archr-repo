@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## v3.3.1 (2026-12-19)
+> **ArcherOS 3.3.1** New images with every fix since 3.3.0: fresh cards join Wi-Fi and the brightness shortcut works from the first boot.
+- [system] release 3.3.1: new images for the R36S family and the AISLPC RG43V PRO, RG52 MINI and RG43H PRO with every fix since 3.3.0 (Wi-Fi on a new network and the brightness shortcut on the first boot, Vulkan for 32-bit ports, MT7601U, PortMaster warning); the 3.3.0 images were removed;
+- [system] fix the first-boot card setup notice drawing its text in the top left corner over the boot animation; it now shows on the boot screen;
+
 ## 20261219.1 (2026-12-19)
 - [system] fix the "Your OS is not supported by PortMaster" warning coming back every few days;
 - [system] DSperate 4.6.0, keeping the SDL audio and layout choices;
