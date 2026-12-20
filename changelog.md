@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261220.2 (2026-12-20)
+- [system] fix a Wi-Fi dongle plugged straight into the OTG port being taken for an internal Wi-Fi adapter: on the R36S and its clones, switching "internal Wi-Fi" off blocked the dongle for good; it is given back on the next boot;
+
 ## 20261220.1 (2026-12-20)
 - [system] the screen no longer stays black after a PortMaster port that runs Weston in the compatibility mode (Braid): it nests in the system screen, and seatd comes back if a port removed it;
 - [system] PortMaster ports that use Weston in the compatibility mode find libjpeg.so.8 and start;
