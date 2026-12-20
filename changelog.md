@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261220.1 (2026-12-20)
+- [system] the screen no longer stays black after a PortMaster port that runs Weston in the compatibility mode (Braid): it nests in the system screen, and seatd comes back if a port removed it;
+- [system] PortMaster ports that use Weston in the compatibility mode find libjpeg.so.8 and start;
+- [system] ports start faster on the R36S: the read-only system folders take 0.08 s instead of 0.32 s;
+
 ## 20261220 (2026-12-20)
 - [system] ports run with the system folders read-only, so a port can no longer remove a library the launcher needs; a missing one is installed again on its own;
 - [system] RetroArch: fix the netplay crash when the other player sends uncompressed data;
