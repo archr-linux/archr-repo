@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261220.3 (2026-12-20)
+- [system] a card written over an old GPT system (dArkOS and others) is no longer a hybrid MBR: the stale GPT header the bootloader restored at every boot is wiped, and Windows mounts EASYROMS again;
+- [flasher] 1.7.1: the end of the card is zeroed on every write, so a card that held a GPT system no longer turns into a hybrid MBR at the first boot;
+
 ## 20261220.2 (2026-12-20)
 - [system] fix a Wi-Fi dongle plugged straight into the OTG port being taken for an internal Wi-Fi adapter: on the R36S and its clones, switching "internal Wi-Fi" off blocked the dongle for good; it is given back on the next boot;
 
