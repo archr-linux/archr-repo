@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261220.4 (2026-12-20)
+- [system] fix a threading issue in the Nintendo 64 GLideN64 plugin when compiling shaders and queuing frame swaps;
+
 ## 20261220.3 (2026-12-20)
 - [system] a card written over an old GPT system (dArkOS and others) is no longer a hybrid MBR: the stale GPT header the bootloader restored at every boot is wiped, and Windows mounts EASYROMS again;
 - [flasher] 1.7.1: the end of the card is zeroed on every write, so a card that held a GPT system no longer turns into a hybrid MBR at the first boot;
