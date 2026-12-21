@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261221 (2026-12-21)
+- [system] the console no longer turns itself on when the charger is plugged in while it is off: it powers off again and keeps charging;
+
 ## 20261220.4 (2026-12-20)
 - [system] fix a threading issue in the Nintendo 64 GLideN64 plugin when compiling shaders and queuing frame swaps;
 - [web] overlay generator: an R36S with the Panel 4 screen (V21, V30) runs at 60 Hz; its factory mode named 60Hz ran at 78 Hz and games tied to 60 Hz stuttered (#111);
