@@ -29,6 +29,7 @@ entry in the same command).
 
 ## 20261221 (2026-12-21)
 - [system] the console no longer turns itself on when the charger is plugged in while it is off: it powers off again and keeps charging;
+- [web] new feature: overlay generator option "Second card slot at 100 MHz" (SD2S) for R36S boards whose second slot stalls at 150 MHz (#105);
 
 ## 20261220.4 (2026-12-20)
 - [system] fix a threading issue in the Nintendo 64 GLideN64 plugin when compiling shaders and queuing frame swaps;
