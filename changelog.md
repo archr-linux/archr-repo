@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261222 (2026-12-22)
+- [web] fix: overlay generator gives the R36H (B10X) its own measured battery table, so the percentage no longer jumps mid-discharge (#88);
+
 ## 20261221 (2026-12-21)
 - [system] the console no longer turns itself on when the charger is plugged in while it is off: it powers off again and keeps charging;
 - [web] new feature: overlay generator option "Second card slot at 100 MHz" (SD2S) for R36S boards whose second slot stalls at 150 MHz (#105);
