@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261222.2 (2026-12-22)
+- [system] fix the speaker playing along with headphones on the Soysauce and other boards with an external amplifier (kernel 40);
+
 ## 20261222.1 (2026-12-22)
 - [launcher] Arch Player: the address keyboard has ?, =, &, 0 and capitals, and a playlist opened from the game list plays its songs (0.18.9);
 
