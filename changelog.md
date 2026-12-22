@@ -29,6 +29,9 @@ entry in the same command).
 
 ## 20261222 (2026-12-22)
 - [web] fix: overlay generator gives the R36H (B10X) its own measured battery table, so the percentage no longer jumps mid-discharge (#88);
+- [system] fix crackling from the speaker in games on the R36S family: PipeWire's minimum buffer raised to 512 (#111);
+- [system] fix zram not starting when /storage is bound from the system partition (#112);
+- [launcher] Arch Player: IPTV opens a list file that holds only your list's link, and Files opens IPTV lists in IPTV (0.18.8);
 
 ## 20261221 (2026-12-21)
 - [system] the console no longer turns itself on when the charger is plugged in while it is off: it powers off again and keeps charging;
