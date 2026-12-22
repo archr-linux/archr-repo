@@ -1,6 +1,23 @@
 {
   "updates": [
     {
+      "id": "20261222.1",
+      "date": "2026-12-22",
+      "size": 708106240,
+      "sha256": "ed55d90116db4bba5126b2b3b3e5e2bde35543deecbaf7863bb9c3f16c7a40b6",
+      "packages": 123,
+      "url": "https://github.com/archr-linux/archr-repo/releases/download/offline/archr-update-20261222.1.tar",
+      "deltas": [
+        {
+          "base": "20261222",
+          "size": 14325760,
+          "sha256": "60d9ee72ea465fe3322414a4f3653af769ef8d443ea918849092e8a8f1e8fb15",
+          "packages": 2,
+          "url": "https://github.com/archr-linux/archr-repo/releases/download/offline/archr-update-20261222.1-from-20261222.tar"
+        }
+      ]
+    },
+    {
       "id": "20261222",
       "date": "2026-12-22",
       "size": 708106240,
