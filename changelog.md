@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261222.1 (2026-12-22)
+- [launcher] Arch Player: the address keyboard has ?, =, &, 0 and capitals, and a playlist opened from the game list plays its songs (0.18.9);
+
 ## 20261222 (2026-12-22)
 - [web] fix: overlay generator gives the R36H (B10X) its own measured battery table, so the percentage no longer jumps mid-discharge (#88);
 - [system] fix crackling from the speaker in games on the R36S family: PipeWire's minimum buffer raised to 512 (#111);
