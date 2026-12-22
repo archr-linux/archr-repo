@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261222.3 (2026-12-22)
+- [launcher] new feature: idle screen, a lock-screen style page with the clock, date, weather, battery, music playing and last game, shown in the launcher after a set time without buttons (Settings › Battery and power; 0.19.0);
+
 ## 20261222.2 (2026-12-22)
 - [system] fix the speaker playing along with headphones on the Soysauce and other boards with an external amplifier (kernel 40);
 
