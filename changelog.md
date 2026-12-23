@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261222.7 (2026-12-22)
+- [launcher] fix the launcher closing after a port that removed its temporary folder (0.19.1);
+
 ## 20261222.6 (2026-12-22)
 - [system] fix the CPU switching speed 60 times a second on an idle menu on the RK3326: ondemand samples every 20 ms, 154 PMIC interrupts a second instead of about 1100 (#113);
 - [system] fix the GPU staying at its top speed after a game (#114);
