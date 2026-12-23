@@ -32,6 +32,7 @@ entry in the same command).
 - [system] fix the RetroAchievements offline queue failing to start on a slow boot;
 - [web] new feature: Colabore, a place to post ideas, bugs and questions and vote on them, with login through GitHub, Discord or Google;
 - [web] new page: terms of use;
+- [web] fix a scrollbar showing under the Colabore tabs;
 
 ## 20261222.7 (2026-12-22)
 - [launcher] fix the launcher closing after a port that removed its temporary folder (0.19.1);
