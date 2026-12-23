@@ -33,6 +33,7 @@ entry in the same command).
 - [web] new feature: Colabore, a place to post ideas, bugs and questions and vote on them, with login through GitHub, Discord or Google;
 - [web] new page: terms of use;
 - [web] fix a scrollbar showing under the Colabore tabs;
+- [web] new feature: attach your console's original DTB to a Colabore bug, with the option to keep it in dtbvault;
 
 ## 20261222.7 (2026-12-22)
 - [launcher] fix the launcher closing after a port that removed its temporary folder (0.19.1);
