@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261223 (2026-12-23)
+- [launcher] new feature: Arquivos, a two-pane file manager with copy, move, trash, text editor and permissions, on by default (0.20.0);
+- [system] fix the RetroAchievements offline queue failing to start on a slow boot;
+
 ## 20261222.7 (2026-12-22)
 - [launcher] fix the launcher closing after a port that removed its temporary folder (0.19.1);
 
