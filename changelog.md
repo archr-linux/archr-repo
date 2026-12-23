@@ -35,6 +35,7 @@ entry in the same command).
 - [system] small boot and packaging fixes: duplicate lines, boot errors from missing CD-ROM settings, second card mounted with noatime, 10 MB less in duplicated libraries (#117);
 - [system] a stick pushed to the very edge is read again instead of being logged as an error 100 times a second (RK3326 joypad drivers, kernel 41) (#118);
 - [system] the launcher comes back after Desktop Mode (#119);
+- [web] new feature: blog at arch-r.io/blog, in English and Portuguese, with news about ArcherOS updates and new features;
 
 ## 20261222.5 (2026-12-22)
 - [system] RetroArch updated to the 22/12 development code (after 1.22.2), with the upstream fixes for the crashes right after an achievement and while measuring OSD text; its new threaded audio pipeline stays off;
