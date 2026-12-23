@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261222.5 (2026-12-22)
+- [system] RetroArch updated to the 22/12 development code (after 1.22.2), with the upstream fixes for the crashes right after an achievement and while measuring OSD text; its new threaded audio pipeline stays off;
+
 ## 20261222.4 (2026-12-22)
 - [system] PlayStation 2 (ARMSX2): with no PS2 BIOS in roms/bios the game no longer closes silently, a notice says what is missing (RG43V PRO, RG52 MINI);
 
