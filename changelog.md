@@ -27,6 +27,15 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261222.6 (2026-12-22)
+- [system] fix the CPU switching speed 60 times a second on an idle menu on the RK3326: ondemand samples every 20 ms, 154 PMIC interrupts a second instead of about 1100 (#113);
+- [system] fix the GPU staying at its top speed after a game (#114);
+- [system] the journal kept on the card is compressed (#115);
+- [system] the MT7601U Wi-Fi guard only runs when that adapter is plugged in (#116);
+- [system] small boot and packaging fixes: duplicate lines, boot errors from missing CD-ROM settings, second card mounted with noatime, 10 MB less in duplicated libraries (#117);
+- [system] a stick pushed to the very edge is read again instead of being logged as an error 100 times a second (RK3326 joypad drivers, kernel 41) (#118);
+- [system] the launcher comes back after Desktop Mode (#119);
+
 ## 20261222.5 (2026-12-22)
 - [system] RetroArch updated to the 22/12 development code (after 1.22.2), with the upstream fixes for the crashes right after an achievement and while measuring OSD text; its new threaded audio pipeline stays off;
 
