@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261223.1 (2026-12-23)
+- [launcher] the USB cable function is now chosen from a list, so moving through it no longer switches functions on (0.20.1);
+- [launcher] new feature: restore a game's own settings from its menu, for when a core option keeps the game from starting (0.20.1);
+- [system] the BIOS page accepts any neogeo.zip that holds the files the core loads (MAME 0.189 set with UniBIOS 4);
+- [system] a MAME core that refuses a ROM from another MAME version now says so and which version it takes;
+- [system] fix the MangoHud notice being cut off, and no network forwarding (IPv6 router adverts on every link);
+
 ## 20261223 (2026-12-23)
 - [launcher] new feature: Arquivos, a two-pane file manager with copy, move, trash, text editor and permissions, on by default (0.20.0);
 - [system] fix the RetroAchievements offline queue failing to start on a slow boot;
