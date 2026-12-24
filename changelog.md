@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261224 (2026-12-24)
+- [system] PortMaster ports built against fmt 10 open again, such as PvZ Portable (libfmt.so.10 now ships next to fmt 9);
+- [system] fix: ports that run their script with set -u no longer log "PM_PIPE: unbound variable" (Portverse Hub);
+
 ## 20261223.3 (2026-12-23)
 - [system] games and ports that move the mouse pointer themselves now work on Wayland, so the cursor follows in Morrowind (OpenMW) and others (SDL2, 64 and 32 bits);
 - [system] ports that need desktop OpenGL use gl4es only when the system has none, for any GPU without Mesa (PortMaster);
