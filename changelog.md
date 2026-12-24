@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261223.2 (2026-12-23)
+- [system] an update that carries systemd no longer boots the console without its interface;
+
 ## 20261223.1 (2026-12-23)
 - [launcher] the USB cable function is now chosen from a list, so moving through it no longer switches functions on (0.20.1);
 - [launcher] new feature: restore a game's own settings from its menu, for when a core option keeps the game from starting (0.20.1);
