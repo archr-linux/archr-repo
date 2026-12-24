@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261224.2 (2026-12-24)
+- [system] new feature: hold FN + Power for 3 seconds to power off safely, even from a game that hangs (the game is saved, the card is written and unmounted); a short press on Power still puts the console to sleep;
+
 ## 20261224.1 (2026-12-24)
 - [system] fix: a burst of bad frames from the ZT9101 Wi-Fi (internal Wi-Fi of some R36S clones) no longer freezes and restarts the console;
 
