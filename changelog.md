@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261224.3 (2026-12-24)
+- [system] fix: updates now install with the processor at its factory speed (1296 MHz), so consoles with a weaker chip no longer restart in the middle of an update and loop on "Repairing an interrupted update"; games keep their full speed;
+
 ## 20261224.2 (2026-12-24)
 - [system] new feature: hold FN + Power for 3 seconds to power off safely, even from a game that hangs (the game is saved, the card is written and unmounted); a short press on Power still puts the console to sleep;
 
