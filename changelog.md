@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261224.1 (2026-12-24)
+- [system] fix: a burst of bad frames from the ZT9101 Wi-Fi (internal Wi-Fi of some R36S clones) no longer freezes and restarts the console;
+
 ## 20261224 (2026-12-24)
 - [system] PortMaster ports built against fmt 10 open again, such as PvZ Portable (libfmt.so.10 now ships next to fmt 9);
 - [system] fix: ports that run their script with set -u no longer log "PM_PIPE: unbound variable" (Portverse Hub);
