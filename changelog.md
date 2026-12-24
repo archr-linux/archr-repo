@@ -45,6 +45,7 @@ entry in the same command).
 - [web] fix a scrollbar showing under the Colabore tabs;
 - [web] new feature: attach your console's original DTB to a Colabore bug, with the option to keep it in dtbvault;
 - [web] new blog post: Colabore, how it works and how it helps;
+- [web] new blog post: Files (Arquivos), the two-pane file manager, and how it keeps your files safe;
 
 ## 20261222.7 (2026-12-22)
 - [launcher] fix the launcher closing after a port that removed its temporary folder (0.19.1);
