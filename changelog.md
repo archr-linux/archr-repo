@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261223.3 (2026-12-23)
+- [system] games and ports that move the mouse pointer themselves now work on Wayland, so the cursor follows in Morrowind (OpenMW) and others (SDL2, 64 and 32 bits);
+- [system] ports that need desktop OpenGL use gl4es only when the system has none, for any GPU without Mesa (PortMaster);
+
 ## 20261223.2 (2026-12-23)
 - [system] an update that carries systemd no longer boots the console without its interface;
 
