@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261225.2 (2026-12-25)
+- [system] fix: Wi-Fi passwords with a backslash or starting with a space are saved the way the Wi-Fi service reads them, so those networks connect;
+
 ## 20261225.1 (2026-12-25)
 - [system] kernel messages now carry their time since boot, so error reports of a freeze or restart show what ran just before it;
 
