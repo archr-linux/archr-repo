@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261225 (2026-12-24)
+- [system] RetroArch 32-bit (used by cores such as gpsp, pcsx_rearmed32 and desmume) now has the PipeWire audio driver, like the 64-bit one (#126);
+
 ## 20261224.4 (2026-12-24)
 - [system] fix: games run on the performance CPU governor again; the "CPU mode" setting only applies outside games, as described (#124);
 - [system] fix: a fast boot no longer leaves a false "previous boot hung" entry in the boot log, and an empty custom autostart folder is skipped (#125);
