@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261225.3 (2026-12-25)
+- [system] fix: a second card with its systems at the root and a leftover roms folder lists the games at the root;
+- [launcher] fix: a system folder copied onto a second card already in the console shows up without restarting;
+
 ## 20261225.2 (2026-12-25)
 - [system] fix: Wi-Fi passwords with a backslash or starting with a space are saved the way the Wi-Fi service reads them, so those networks connect;
 - [web] fix: overlay generator, a clone whose codec gates the speaker amplifier keeps the amplified audio even with the SRs option, so the speaker plays (#128);
