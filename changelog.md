@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261225.1 (2026-12-25)
+- [system] kernel messages now carry their time since boot, so error reports of a freeze or restart show what ran just before it;
+
 ## 20261225 (2026-12-24)
 - [system] RetroArch 32-bit (used by cores such as gpsp, pcsx_rearmed32 and desmume) now has the PipeWire audio driver, like the 64-bit one (#126);
 
