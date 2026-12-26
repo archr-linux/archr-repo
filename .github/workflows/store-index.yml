@@ -4,8 +4,11 @@
 # instead of spending each console's 60 unauthenticated API calls an hour.
 name: store-index
 on:
+  # GitHub runs scheduled workflows late or skips them under load (runs came
+  # 3 to 7 hours apart, so new themes took that long to reach the consoles);
+  # asking every 15 minutes gives it four chances an hour.
   schedule:
-    - cron: '23 * * * *'
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
