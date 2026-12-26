@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261226.1 (2026-12-26)
+- [system] fix: the error report keeps the readable start of a crash record that a sudden reset cut short;
+
 ## 20261226 (2026-12-26)
 - [system] fix: the screen colour and brightness curve (Picture settings) comes back after the interface restarts, instead of staying off until the next boot;
 - [web] new feature: theme showcase at arch-r.io/themes, with screenshots, the creator, GitHub stars, votes with the Colabore account, and how to make your own theme;
