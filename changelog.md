@@ -29,6 +29,7 @@ entry in the same command).
 
 ## 20261226 (2026-12-26)
 - [system] fix: the screen colour and brightness curve (Picture settings) comes back after the interface restarts, instead of staying off until the next boot;
+- [web] new feature: theme showcase at arch-r.io/themes, with screenshots, the creator, GitHub stars, votes with the Colabore account, and how to make your own theme;
 
 ## 20261225.3 (2026-12-25)
 - [system] fix: a second card with its systems at the root and a leftover roms folder lists the games at the root;
