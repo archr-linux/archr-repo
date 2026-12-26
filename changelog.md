@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261226.3 (2026-12-26)
+- [system] fix: error reports of ports no longer list as missing the libraries a port ships in its own folders;
+
 ## 20261226.2 (2026-12-26)
 - [system] new feature: ArcherFly (beta), the ArcherOS build of Flycast, faster on the RK3326 (93-97% of a Dreamcast's speed in our tests, Vulkan): pick it in Y > Emulator for Dreamcast, Naomi and Atomiswave; Flycast stays the default;
 
