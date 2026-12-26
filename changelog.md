@@ -30,10 +30,10 @@ entry in the same command).
 ## 20261225.3 (2026-12-25)
 - [system] fix: a second card with its systems at the root and a leftover roms folder lists the games at the root;
 - [launcher] fix: a system folder copied onto a second card already in the console shows up without restarting;
+- [web] the overlay generator change for codec-gated clones (SRs) is undone: it left a board without sound; SRs works as before (#128);
 
 ## 20261225.2 (2026-12-25)
 - [system] fix: Wi-Fi passwords with a backslash or starting with a space are saved the way the Wi-Fi service reads them, so those networks connect;
-- [web] fix: overlay generator, a clone whose codec gates the speaker amplifier keeps the amplified audio even with the SRs option, so the speaker plays (#128);
 
 ## 20261225.1 (2026-12-25)
 - [system] kernel messages now carry their time since boot, so error reports of a freeze or restart show what ran just before it;
