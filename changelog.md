@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.9 (2026-12-27)
+- [system] fix: Render96ex can extract the game files again: the system now has the libraries its own compiler needs (libisl, libmpfr, libmpc) (RK3562);
+
+## 20261227.8 (2026-12-27)
+- [system] fix: Render96ex can extract the game files again: the system now has the libraries its own compiler needs (libisl, libmpfr, libmpc) (RK3326);
+
 ## 20261227.7 (2026-12-27)
 - [system] new feature: hold FN alone for 3 seconds to close whatever is on screen (game, port or app) and bring the launcher back, for a black or frozen screen after a game exits (RK3562);
 
