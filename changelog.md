@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261226.4 (2026-12-26)
+- [system] fix: a console that the charger had turned on no longer powers off by itself after a restart (after an update, for example);
+
 ## 20261226.3 (2026-12-26)
 - [system] fix: error reports of ports no longer list as missing the libraries a port ships in its own folders;
 
