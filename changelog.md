@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.7 (2026-12-27)
+- [system] new feature: hold FN alone for 3 seconds to close whatever is on screen (game, port or app) and bring the launcher back, for a black or frozen screen after a game exits (RK3562);
+
+## 20261227.6 (2026-12-27)
+- [system] new feature: hold FN alone for 3 seconds to close whatever is on screen (game, port or app) and bring the launcher back, for a black or frozen screen after a game exits (RK3326);
+
 ## 20261227.5 (2026-12-27)
 - [launcher] fix: Nintendo 3DS games can be scraped (0.20.3) (#130);
 
