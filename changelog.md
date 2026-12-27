@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.12 (2026-12-27)
+- [launcher] IPTV: providers' Xtream links (get.php with user and password) open through the panel, with live channels, movies and series by category; My lists can edit, rename and delete addresses (0.21.0);
+
+## 20261227.11 (2026-12-27)
+- [launcher] IPTV: providers' Xtream links (get.php with user and password) open through the panel, with live channels, movies and series by category; My lists can edit, rename and delete addresses (0.21.0);
+
 ## 20261227.10 (2026-12-27)
 - [system] ArcherFly (beta): L1/R1 are the Dreamcast triggers on handhelds without analog triggers (accelerate and brake in Crazy Taxi), Naomi and Atomiswave games find their ROM and BIOS files in more places, and games run a little faster;
 
