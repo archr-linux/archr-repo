@@ -27,6 +27,22 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261226.5 (2026-12-26)
+- [system] RK3562 (RG43V PRO, RG43H PRO, RG52 MINI): this update brings these consoles the fixes held since 20261222.5, listed below;
+- [system] fix: a console that the charger had turned on no longer powers off by itself after a restart (after an update, for example);
+- [launcher] new feature: Arquivos, a two-pane file manager with copy, move, trash, text editor and permissions (0.20.0);
+- [launcher] new feature: restore a game's own settings from its menu; the USB cable function is chosen from a list (0.20.1);
+- [launcher] fix: a system folder copied onto a second card shows up without restarting, and the launcher no longer closes after a port that removed its temporary folder (0.20.2);
+- [system] fix: the GPU no longer stays at its top speed after a game, and games run on the performance CPU governor again (#113, #114, #124);
+- [system] fix: an update that carries systemd no longer boots the console without its interface, and the launcher comes back after Desktop Mode (#119);
+- [system] new feature: hold FN + Power for 3 seconds to power off safely, even from a game that hangs;
+- [system] fix: Wi-Fi passwords with a backslash or starting with a space connect; a second card with its systems at the root lists its games;
+- [system] fix: the screen colour curve (Picture settings) comes back after the interface restarts;
+- [system] games and ports that move the mouse pointer now work on Wayland (SDL2, 64 and 32 bits); PortMaster ports built against fmt 10 open, and gl4es is used only without desktop OpenGL;
+- [system] RetroArch 32-bit has the PipeWire audio driver (#126);
+- [system] the BIOS page accepts a neogeo.zip with UniBIOS 4; a MAME core that refuses a ROM from another MAME version says so; the MangoHud notice is no longer cut off;
+- [system] small fixes: no network forwarding, the RetroAchievements offline queue starts on a slow boot, the card journal is compressed, error reports keep a crash record cut by a reset and stop listing a port's own libraries as missing (#115, #117);
+
 ## 20261226.4 (2026-12-26)
 - [system] fix: a console that the charger had turned on no longer powers off by itself after a restart (after an update, for example);
 
