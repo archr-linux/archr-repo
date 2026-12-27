@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.14 (2026-12-27)
+- [system] fix: ports that set XDG_RUNTIME_DIR=/tmp (LEGO Batman, PSPverse, Don't Starve, N.O.V.A. HD and others) no longer stop at 'wayland not available';
+
+## 20261227.13 (2026-12-27)
+- [system] fix: ports that set XDG_RUNTIME_DIR=/tmp (LEGO Batman, PSPverse, Don't Starve, N.O.V.A. HD and others) no longer stop at 'wayland not available';
+
 ## 20261227.12 (2026-12-27)
 - [launcher] IPTV: providers' Xtream links (get.php with user and password) open through the panel, with live channels, movies and series by category; My lists can edit, rename and delete addresses (0.21.0);
 
