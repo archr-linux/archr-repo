@@ -1,49 +1,70 @@
-# The store catalogue (store-index/build.mjs), rebuilt every hour and kept
-# alone on the "store" branch: the launcher reads
+# The store catalogue (store-index/build.mjs), kept alone on the "store"
+# branch: the launcher reads
 # https://raw.githubusercontent.com/archr-linux/archr-repo/store/index.json
 # instead of spending each console's 60 unauthenticated API calls an hour.
+#
+# GitHub runs scheduled workflows hours late or not at all (runs came 3 to
+# 7 hours apart even when asked every 15 minutes), so one run stays alive
+# and rebuilds every 10 minutes for almost the 6 hours a job may last, then
+# starts the next run itself (workflow_dispatch works with GITHUB_TOKEN).
+# The schedule only brings the chain back if it ever breaks; the
+# concurrency group keeps a single run going, the others wait or drop.
 name: store-index
 on:
-  # GitHub runs scheduled workflows late or skips them under load (runs came
-  # 3 to 7 hours apart, so new themes took that long to reach the consoles);
-  # asking every 15 minutes gives it four chances an hour.
   schedule:
-    - cron: '8,23,38,53 * * * *'
+    - cron: '8,38 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: store-index
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Build
+      - name: Build and publish every 10 minutes
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node store-index/build.mjs "$RUNNER_TEMP/index.json"
-      - name: Publish when it changed
         run: |
-          set -e
-          if git fetch -q --depth 1 origin store 2>/dev/null &&
-             git show FETCH_HEAD:index.json > "$RUNNER_TEMP/old.json" 2>/dev/null &&
-             cmp -s "$RUNNER_TEMP/old.json" "$RUNNER_TEMP/index.json"; then
-            echo "unchanged"; exit 0
-          fi
-          dir="$RUNNER_TEMP/store"
-          git init -q "$dir"
-          cp "$RUNNER_TEMP/index.json" "$dir/index.json"
-          cd "$dir"
-          git config user.name "archr-store-index"
-          git config user.email "archr-store-index@users.noreply.github.com"
-          git add index.json
-          git commit -q -m "store index"
-          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/store
+          set -u
+          publish() {
+            if git fetch -q --depth 1 origin store 2>/dev/null &&
+               git show FETCH_HEAD:index.json > "$RUNNER_TEMP/old.json" 2>/dev/null &&
+               cmp -s "$RUNNER_TEMP/old.json" "$RUNNER_TEMP/index.json"; then
+              echo "$(date -u +%T) unchanged"; return 0
+            fi
+            dir="$RUNNER_TEMP/store"
+            rm -rf "$dir"
+            git init -q "$dir"
+            cp "$RUNNER_TEMP/index.json" "$dir/index.json"
+            (
+              cd "$dir" &&
+              git config user.name "archr-store-index" &&
+              git config user.email "archr-store-index@users.noreply.github.com" &&
+              git add index.json &&
+              git commit -q -m "store index" &&
+              git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/store
+            ) && echo "$(date -u +%T) published"
+          }
+          end=$(( $(date +%s) + 340 * 60 ))
+          while :; do
+            if node store-index/build.mjs "$RUNNER_TEMP/index.json"; then
+              publish || echo "$(date -u +%T) publish failed"
+            else
+              echo "$(date -u +%T) build failed"
+            fi
+            [ $(( $(date +%s) + 600 )) -lt "$end" ] || break
+            sleep 600
+          done
+      - name: Start the next run
+        if: success() || failure()
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run store-index.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
