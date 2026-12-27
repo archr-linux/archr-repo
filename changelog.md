@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261226.6 (2026-12-26)
+- [system] fix: DuckStation (PlayStation) no longer crashes when you close a game from its menu, and saves its resume state again (RK3562);
+
 ## 20261226.5 (2026-12-26)
 - [system] RK3562 (RG43V PRO, RG43H PRO, RG52 MINI): this update brings these consoles the fixes held since 20261222.5, listed below;
 - [system] fix: a console that the charger had turned on no longer powers off by itself after a restart (after an update, for example);
