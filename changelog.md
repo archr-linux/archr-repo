@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.5 (2026-12-27)
+- [launcher] fix: Nintendo 3DS games can be scraped (0.20.3) (#130);
+
+## 20261227.4 (2026-12-27)
+- [launcher] fix: Nintendo 3DS games can be scraped (0.20.3) (#130);
+
 ## 20261227.3 (2026-12-27)
 - [system] new feature: N64 in Vulkan (beta) with the ParaLLEl-RDP video plugin, accurate graphics on the RK3326: pick "parallel (vulkan, beta)" in Y > Video plugin for N64; GLideN64 stays the default, and games open faster on their second start (shader cache);
 
