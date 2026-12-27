@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.1 (2026-12-27)
+- [system] Vulkan games no longer wait for the GPU to finish each frame before going on: emulators limited by the GPU get faster and smoother (ArcherFly in Crazy Taxi 2: 35 to 45 frames on screen per second), with no change where the GPU is not the limit;
+
 ## 20261227 (2026-12-27)
 - [system] new feature: Archer-3000 (beta), the ArcherOS build of PPSSPP for the RK3326, with a faster JIT and Vulkan: pick it per system or game in Y > Emulator for PSP; PPSSPP stays the default, and Archer-3000 keeps its own settings and saves;
 
