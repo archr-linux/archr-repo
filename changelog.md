@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.3 (2026-12-27)
+- [system] new feature: N64 in Vulkan (beta) with the ParaLLEl-RDP video plugin, accurate graphics on the RK3326: pick "parallel (vulkan, beta)" in Y > Video plugin for N64; GLideN64 stays the default, and games open faster on their second start (shader cache);
+
 ## 20261227.2 (2026-12-27)
 - [system] Vulkan games no longer wait for the GPU to finish each frame before going on: emulators limited by the GPU get faster and smoother (RK3562);
 
