@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227 (2026-12-27)
+- [system] new feature: Archer-3000 (beta), the ArcherOS build of PPSSPP for the RK3326, with a faster JIT and Vulkan: pick it per system or game in Y > Emulator for PSP; PPSSPP stays the default, and Archer-3000 keeps its own settings and saves;
+
 ## 20261226.6 (2026-12-26)
 - [system] fix: DuckStation (PlayStation) no longer crashes when you close a game from its menu, and saves its resume state again (RK3562);
 
