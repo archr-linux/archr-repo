@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.16 (2026-12-27)
+- [system] Archer-3000 (beta): faster texture lookups and Vulkan uploads, lighter JIT, vertex and sound work on the RK3326;
+
 ## 20261227.15 (2026-12-27)
 - [system] ArcherFly (beta): much faster on the RK3326 (Crazy Taxi 2 at 640x480 goes from ~80% to 95-99% of full speed) and cooler, with less slowdown from heat;
 
