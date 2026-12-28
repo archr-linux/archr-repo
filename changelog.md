@@ -27,6 +27,16 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.18 (2026-12-28)
+- [system] fix: RetroArch no longer crashes when the melonDS screen layout is changed in a game (it read a frame the core had already freed);
+- [system] fix: the report of a boot that ended abruptly says which game was open;
+- [system] fix: Soy Sauce: the joypad driver no longer locks up when a game starts the rumble;
+
+## 20261228.17 (2026-12-28)
+- [system] fix: RetroArch no longer crashes when the melonDS screen layout is changed in a game (it read a frame the core had already freed);
+- [system] fix: the report of a boot that ended abruptly says which game was open;
+- [system] fix: Soy Sauce: the joypad driver no longer locks up when a game starts the rumble;
+
 ## 20261228.16 (2026-12-28)
 - [system] fix: OpenBOR games open (they showed the OpenBOR menu: its pak link failed on the exFAT roms partition); its settings and saves move to /storage/.config/openbor, and the backup keeps them;
 
