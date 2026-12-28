@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.1 (2026-12-28)
+- [launcher] new feature: Clássico, a text-only launcher in four tones that uses about 12 MB of memory, with every system function; switch in Settings › System › Launcher type (new installs ask on first boot); L1/R1 act on release, so L1 + A only takes the screenshot (#131) (0.21.13);
+
+## 20261228 (2026-12-28)
+- [launcher] new feature: Clássico, a text-only launcher in four tones that uses about 12 MB of memory, with every system function; switch in Settings › System › Launcher type (new installs ask on first boot); L1/R1 act on release, so L1 + A only takes the screenshot (#131) (0.21.13);
+
 ## 20261227.22 (2026-12-27)
 - [launcher] fix: Settings › Performance › Turbo shows only on devices whose kernel has the boost frequency; it did nothing on the RK3562 and on clones without it (0.21.3);
 
