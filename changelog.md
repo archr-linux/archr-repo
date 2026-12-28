@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.7 (2026-12-28)
+- [launcher] new feature: Clássico: Carousel view for the systems screen and the games lists (Settings › System › Clássico), one item at a time with its neighbours at the sides, last played, play time and last save (0.21.19);
+
+## 20261228.6 (2026-12-28)
+- [launcher] new feature: Clássico: Carousel view for the systems screen and the games lists (Settings › System › Clássico), one item at a time with its neighbours at the sides, last played, play time and last save (0.21.19);
+- [system] fix: R36S original image with a panel overlay: the device tree is pinned to the R36S one, so a board the stock bootloader sometimes misreads (ODROID-GO Super: rotated or black screen, other buttons) always boots right (#133);
+
 ## 20261228.5 (2026-12-28)
 - [launcher] fix: Clássico shows every text formatted (some rows and panels showed raw keys such as settings.samba_at); System info titles, empty readings and the launcher version (now with its number) as in the full launcher (0.21.17);
 - [system] new feature: Settings › Battery and power › Reset battery gauge, for a reading that went wrong after crashes: the RK817 gauge starts over as for a new battery (#132);
