@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.12 (2026-12-28)
+- [launcher] fix: Clássico notices go away on their own (they stayed until a button was pressed), and the idle screen shows the clock, date, battery and Wi-Fi instead of a dimmed menu (0.21.21);
+
+## 20261228.11 (2026-12-28)
+- [launcher] fix: Clássico notices go away on their own (they stayed until a button was pressed), and the idle screen shows the clock, date, battery and Wi-Fi instead of a dimmed menu (0.21.21);
+
 ## 20261228.10 (2026-12-28)
 - [system] new feature: XiFan XF35H support, contributed by Rhada84 (PR #134): its own device tree (screen, swapped L3/R3, rumble, Wi-Fi, amplified audio), device settings and an "RGB Control" port for the stick LEDs; on the clone image pick it in extlinux/extlinux.conf;
 
