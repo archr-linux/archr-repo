@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261227.22 (2026-12-27)
+- [launcher] fix: Settings › Performance › Turbo shows only on devices whose kernel has the boost frequency; it did nothing on the RK3562 and on clones without it (0.21.3);
+
+## 20261227.21 (2026-12-27)
+- [launcher] fix: Settings › Performance › Turbo shows only on devices whose kernel has the boost frequency; it did nothing on the RK3562 and on clones without it (0.21.3);
+
 ## 20261227.20 (2026-12-27)
 - [system] Ajuste automático de CPU: time spent in fast-forward (RetroArch) no longer counts when the module learns a game's CPU ceiling (launcher 0.21.2);
 
