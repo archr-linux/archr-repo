@@ -27,6 +27,14 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.5 (2026-12-28)
+- [launcher] fix: Clássico shows every text formatted (some rows and panels showed raw keys such as settings.samba_at); System info titles, empty readings and the launcher version (now with its number) as in the full launcher (0.21.17);
+- [system] new feature: Settings › Battery and power › Reset battery gauge, for a reading that went wrong after crashes: the RK817 gauge starts over as for a new battery (#132);
+
+## 20261228.4 (2026-12-28)
+- [launcher] fix: Clássico shows every text formatted (some rows and panels showed raw keys such as settings.samba_at); System info titles, empty readings and the launcher version (now with its number) as in the full launcher (0.21.17);
+- [system] new feature: Settings › Battery and power › Reset battery gauge, for a reading that went wrong after crashes: the RK817 gauge starts over as for a new battery (#132);
+
 ## 20261228.3 (2026-12-28)
 - [launcher] fix: Clássico: START opens the Start menu (it showed a "next version" notice); saves, captures, achievements, the game switcher and resume got their screens; the clock, Wi-Fi and battery sit evenly spaced on one line (0.21.14);
 
