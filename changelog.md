@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.21 (2026-12-28)
+- [system] ArcherFly (Dreamcast, Naomi, Atomiswave) and Archer-3000 (PSP) betas now on the RG43V PRO / RG52 MINI too, as options beside the default emulators;
+
 ## 20261228.20 (2026-12-28)
 - [system] fast-forward counts apart in PPSSPP, Archer-3000, Flycast, ArcherFly, mupen64plus, melonDS, DSperate and mednafen too, so the CPU tuning does not learn from sped-up play;
 - [system] PPSSPP and Archer-3000: hold Select + R2 for fast-forward (R2 alone still saves the state);
