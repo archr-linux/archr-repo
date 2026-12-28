@@ -27,6 +27,16 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.20 (2026-12-28)
+- [system] fast-forward counts apart in PPSSPP, Archer-3000, Flycast, ArcherFly, mupen64plus, melonDS, DSperate and mednafen too, so the CPU tuning does not learn from sped-up play;
+- [system] PPSSPP and Archer-3000: hold Select + R2 for fast-forward (R2 alone still saves the state);
+- [launcher] choice lists instead of left/right for GPU driver, sleep, sound output, CPU mode, language and time zone; restore game settings also clears folder overrides; ZX Spectrum model setting; modules can get their own folder in roms;
+
+## 20261228.19 (2026-12-28)
+- [system] fast-forward counts apart in PPSSPP, Archer-3000, Flycast, ArcherFly, mupen64plus, melonDS, DSperate and mednafen too, so the CPU tuning does not learn from sped-up play;
+- [system] PPSSPP and Archer-3000: hold Select + R2 for fast-forward (R2 alone still saves the state);
+- [launcher] choice lists instead of left/right for GPU driver, sleep, sound output, CPU mode, language and time zone; restore game settings also clears folder overrides; ZX Spectrum model setting; modules can get their own folder in roms;
+
 ## 20261228.18 (2026-12-28)
 - [system] fix: RetroArch no longer crashes when the melonDS screen layout is changed in a game (it read a frame the core had already freed);
 - [system] fix: the report of a boot that ended abruptly says which game was open;
