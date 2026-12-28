@@ -27,6 +27,18 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.16 (2026-12-28)
+- [system] fix: OpenBOR games open (they showed the OpenBOR menu: its pak link failed on the exFAT roms partition); its settings and saves move to /storage/.config/openbor, and the backup keeps them;
+
+## 20261228.15 (2026-12-28)
+- [system] fix: OpenBOR games open (they showed the OpenBOR menu: its pak link failed on the exFAT roms partition); its settings and saves move to /storage/.config/openbor, and the backup keeps them;
+
+## 20261228.14 (2026-12-28)
+- [system] fix: the second card shows over USB (file transfer, MTP) as "Roms 2" next to Roms, when it is in the console as the USB connects;
+
+## 20261228.13 (2026-12-28)
+- [system] fix: the second card shows over USB (file transfer, MTP) as "Roms 2" next to Roms, when it is in the console as the USB connects;
+
 ## 20261228.12 (2026-12-28)
 - [launcher] fix: Clássico notices go away on their own (they stayed until a button was pressed), and the idle screen shows the clock, date, battery and Wi-Fi instead of a dimmed menu (0.21.21);
 
