@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.9 (2026-12-28)
+- [launcher] fix: Clássico writes 1-2 players in the plural, as the standard launcher does (0.21.20);
+- [web] new post: Clássico, the text-only launcher;
+
+## 20261228.8 (2026-12-28)
+- [launcher] fix: Clássico writes 1-2 players in the plural, as the standard launcher does (0.21.20);
+
 ## 20261228.7 (2026-12-28)
 - [launcher] new feature: Clássico: Carousel view for the systems screen and the games lists (Settings › System › Clássico), one item at a time with its neighbours at the sides, last played, play time and last save (0.21.19);
 
