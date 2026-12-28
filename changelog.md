@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.3 (2026-12-28)
+- [launcher] fix: Clássico: START opens the Start menu (it showed a "next version" notice); saves, captures, achievements, the game switcher and resume got their screens; the clock, Wi-Fi and battery sit evenly spaced on one line (0.21.14);
+
+## 20261228.2 (2026-12-28)
+- [launcher] fix: Clássico: START opens the Start menu (it showed a "next version" notice); saves, captures, achievements, the game switcher and resume got their screens; the clock, Wi-Fi and battery sit evenly spaced on one line (0.21.14);
+
 ## 20261228.1 (2026-12-28)
 - [launcher] new feature: Clássico, a text-only launcher in four tones that uses about 12 MB of memory, with every system function; switch in Settings › System › Launcher type (new installs ask on first boot); L1/R1 act on release, so L1 + A only takes the screenshot (#131) (0.21.13);
 
