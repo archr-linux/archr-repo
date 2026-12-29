@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.31 (2026-12-29)
+- [launcher] the settings menus wrap around: down on the last row goes to the first, up on the first goes to the last (0.21.23);
+
+## 20261228.30 (2026-12-29)
+- [launcher] the settings menus wrap around: down on the last row goes to the first, up on the first goes to the last (0.21.23);
+
 ## 20261228.29 (2026-12-29)
 - [system] the abrupt-shutdown report names a game whose name never reached the card instead of an empty '(, )';
 
