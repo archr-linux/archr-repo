@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.43 (2026-12-29)
+- [system] fix: Eject only finishes once the pendrive or card is unmounted everywhere, so a FAT drive is no longer left dirty (RK3562);
+
 ## 20261228.42 (2026-12-29)
 - [launcher] fix: Storage and the START menu show a pendrive plugged in later or swapped for another; Eject only says it can be removed once the drive is really unmounted; the Updates card no longer reads "Unavailable" (0.21.26, RK3562);
 
