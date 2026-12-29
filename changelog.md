@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.32 (2026-12-29)
+- [system] fix: the console no longer freezes when a USB device (often a Wi-Fi adapter) on the OTG port resets (kernel oops in the dwc2 USB driver);
+- [system] fix: a Tenda/AIC8800 USB Wi-Fi adapter that resets or is unplugged no longer floods the screen and the log with 'urb fail' errors;
+- [system] fix: gpsp (the Game Boy Advance core) updated to the current upstream version, with fixes to its ARM recompiler and to memory handling (it crashed in some games);
+- [system] fix: Game Boy Advance and other 32-bit RetroArch cores no longer quit at once after a game that ran on Vulkan;
+- [system] the abrupt-shutdown report names a game whose name never reached the card instead of an empty '(, )';
+
 ## 20261228.31 (2026-12-29)
 - [launcher] the settings menus wrap around: down on the last row goes to the first, up on the first goes to the last (0.21.23);
 
