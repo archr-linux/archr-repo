@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.26 (2026-12-28)
+- [system] diagnostic report on consoles without FN (the XiFan XF35H): hold L3 + R3 for 3 s;
+
+## 20261228.25 (2026-12-28)
+- [system] diagnostic report on consoles without FN (the XiFan XF35H): hold L3 + R3 for 3 s;
+- [web] controls docs: the L3 + R3 report chord on consoles without FN;
+
 ## 20261228.24 (2026-12-28)
 - [system] XiFan XF35H: L3 and R3 no longer swapped, and rumble works (the motor is on a GPIO, driven through pwm-gpio);
 
