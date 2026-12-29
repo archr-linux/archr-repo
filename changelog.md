@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.39 (2026-12-29)
+- [system] fix: RK3326 consoles no longer crash (kernel panic) when the processor wakes from its deepest sleep state; that state stays off, the lighter sleep stays (a little more battery use with the console idle);
+
 ## 20261228.38 (2026-12-29)
 - [launcher] fix: the Classic launcher shows the update check and the download and install progress (0.21.25);
 
