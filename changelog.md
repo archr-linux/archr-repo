@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.34 (2026-12-29)
+- [system] fix: the update number in Settings › System and the update notes stopped changing on some consoles; they now follow each update again;
+
+## 20261228.33 (2026-12-29)
+- [system] fix: the update number in Settings › System and the update notes stopped changing on some consoles; they now follow each update again;
+
 ## 20261228.32 (2026-12-29)
 - [system] fix: the console no longer freezes when a USB device (often a Wi-Fi adapter) on the OTG port resets (kernel oops in the dwc2 USB driver);
 - [system] fix: a Tenda/AIC8800 USB Wi-Fi adapter that resets or is unplugged no longer floods the screen and the log with 'urb fail' errors;
