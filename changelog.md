@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.38 (2026-12-29)
+- [launcher] fix: the Classic launcher shows the update check and the download and install progress (0.21.25);
+
+## 20261228.37 (2026-12-29)
+- [launcher] fix: the Classic launcher shows the update check and the download and install progress (0.21.25);
+
 ## 20261228.36 (2026-12-29)
 - [launcher] new feature: Eject for USB drives and the second card, in Settings › Storage and in the START menu while one is plugged in; it says what is still using it (0.21.24);
 - [system] a USB drive plugged in at boot is no longer taken as the second card;
