@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.24 (2026-12-28)
+- [system] XiFan XF35H: L3 and R3 no longer swapped, and rumble works (the motor is on a GPIO, driven through pwm-gpio);
+
 ## 20261228.23 (2026-12-28)
 - [system] fix: libretro cores mupen64plus, mupen64plus-next, parallel-n64, bsnes-mercury, atari800, hatari, scummvm and uae4arm now keep the floating-point registers when they switch threads (could corrupt maths inside the emulation);
 
