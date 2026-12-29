@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.42 (2026-12-29)
+- [launcher] fix: Storage and the START menu show a pendrive plugged in later or swapped for another; Eject only says it can be removed once the drive is really unmounted; the Updates card no longer reads "Unavailable" (0.21.26, RK3562);
+
+## 20261228.41 (2026-12-29)
+- [launcher] fix: Storage and the START menu show a pendrive plugged in later or swapped for another; Eject only says it can be removed once the drive is really unmounted; the Updates card no longer reads "Unavailable" (0.21.26);
+
 ## 20261228.39 (2026-12-29)
 - [system] fix: RK3326 consoles no longer crash (kernel panic) when the processor wakes from its deepest sleep state; that state stays off, the lighter sleep stays (a little more battery use with the console idle);
 
