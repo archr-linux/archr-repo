@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.28 (2026-12-29)
+- [system] fix: gpsp (the Game Boy Advance core) updated to the current upstream version, with fixes to its ARM recompiler and to memory handling (it crashed in some games);
+- [system] fix: Game Boy Advance and other 32-bit RetroArch cores no longer quit at once after a game that ran on Vulkan;
+
 ## 20261228.26 (2026-12-28)
 - [system] diagnostic report on consoles without FN (the XiFan XF35H): hold L3 + R3 for 3 s;
 
