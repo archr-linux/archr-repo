@@ -34,6 +34,7 @@ entry in the same command).
 ## 20261228.35 (2026-12-29)
 - [launcher] new feature: Eject for USB drives and the second card, in Settings › Storage and in the START menu while one is plugged in; it says what is still using it (0.21.24);
 - [system] a USB drive plugged in at boot is no longer taken as the second card;
+- [web] launcher docs: Eject for USB drives and the second card;
 
 ## 20261228.34 (2026-12-29)
 - [system] fix: the update number in Settings › System and the update notes stopped changing on some consoles; they now follow each update again;
