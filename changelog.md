@@ -32,6 +32,7 @@ entry in the same command).
 
 ## 20261228.47 (2026-12-30)
 - [system] fix: DuckStation (PlayStation) no longer shows its own update window over the game when the console is online;
+- [web] new feature: overlay generator option "Continuous DSI clock" (CCK) for R36S Clone V20 screens with a duplicated or shifted picture (#136);
 
 ## 20261228.44 (2026-12-29)
 - [system] fix: the battery no longer shows 0% when you turn on a console that was charged while off, and the learned capacity only takes believable values (RK3326);
