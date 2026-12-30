@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.44 (2026-12-29)
+- [system] fix: the battery no longer shows 0% when you turn on a console that was charged while off, and the learned capacity only takes believable values (RK3326);
+- [system] fix: Eject only finishes once the pendrive or card is unmounted everywhere, so a FAT drive is no longer left dirty (RK3326);
+
 ## 20261228.43 (2026-12-29)
 - [system] fix: Eject only finishes once the pendrive or card is unmounted everywhere, so a FAT drive is no longer left dirty (RK3562);
 - [flasher] new feature: XiFan XF35H in the console list, written with its own device tree (flasher 1.7.2);
