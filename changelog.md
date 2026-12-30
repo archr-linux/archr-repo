@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.48 (2026-12-30)
+- [system] fix: DuckStation (PlayStation) no longer shows its own update window over the game when the console is online (RK3562);
+
+## 20261228.47 (2026-12-30)
+- [system] fix: DuckStation (PlayStation) no longer shows its own update window over the game when the console is online;
+
 ## 20261228.44 (2026-12-29)
 - [system] fix: the battery no longer shows 0% when you turn on a console that was charged while off, and the learned capacity only takes believable values (RK3326);
 - [system] fix: Eject only finishes once the pendrive or card is unmounted everywhere, so a FAT drive is no longer left dirty (RK3326);
