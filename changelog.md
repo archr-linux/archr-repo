@@ -30,6 +30,7 @@ entry in the same command).
 ## 20261228.44 (2026-12-29)
 - [system] fix: the battery no longer shows 0% when you turn on a console that was charged while off, and the learned capacity only takes believable values (RK3326);
 - [system] fix: Eject only finishes once the pendrive or card is unmounted everywhere, so a FAT drive is no longer left dirty (RK3326);
+- [flasher] fix: XiFan XF35H controls work on a freshly written card (rumble comes back with the first update; flasher 1.7.3);
 
 ## 20261228.43 (2026-12-29)
 - [system] fix: Eject only finishes once the pendrive or card is unmounted everywhere, so a FAT drive is no longer left dirty (RK3562);
