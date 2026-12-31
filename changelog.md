@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.62 (2026-12-31)
+- [system] glibc 2.41 (64 and 32-bit): programs built on Debian 13 run natively (RK3562);
+
+## 20261228.61 (2026-12-31)
+- [system] glibc 2.41 (64 and 32-bit): programs built on Debian 13 run natively;
+
 ## 20261228.60 (2026-12-31)
 - [system] libinput 1.28.1: the newer version programs built on Debian 13 ask for (RK3562);
 
