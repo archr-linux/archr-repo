@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.68 (2026-12-31)
+- [system] fix: SDL opens an OpenGL ES window when a port loads the Mali driver directly (RK3562);
+
+## 20261228.67 (2026-12-31)
+- [system] fix: SDL opens an OpenGL ES window when a port loads the Mali driver directly (Resident Evil 4 and Devil May Cry 4, iOS ports);
+
 ## 20261228.66 (2026-12-31)
 - [system] fix: 32-bit Vulkan programs find a driver under panfrost (RK3562);
 
