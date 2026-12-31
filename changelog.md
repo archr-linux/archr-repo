@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.50 (2026-12-30)
+- [system] fix: ports that link libsamplerate (PS2Recomp) open: the library is now part of the system (RK3562);
+
+## 20261228.49 (2026-12-30)
+- [system] fix: ports that link libsamplerate (PS2Recomp) open: the library is now part of the system;
+
 ## 20261228.48 (2026-12-30)
 - [system] fix: DuckStation (PlayStation) no longer shows its own update window over the game when the console is online (RK3562);
 
