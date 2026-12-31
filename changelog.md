@@ -27,6 +27,21 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.82 (2026-12-31)
+- [system] new feature: Vulkan for 32-bit programs and ports on the RK3562 (RG43V PRO, RG52 MINI);
+- [system] a port that fails right away in the Debian mode goes back to the normal system by itself;
+- [system] fix 32-bit ports (Demon's Souls and other PS Vita ports) that stopped opening after the system had sent them to the Debian mode;
+- [system] 32-bit programs run in the Debian compatibility mode, with the system's own libraries;
+- [system] ports in the Debian compatibility mode use the system's Vulkan driver, 64-bit and 32-bit (before, they found no Vulkan at all);
+- [launcher] fix the memory that grew by about 0.4 MB every minute with the console left on the clock screen (Idle screen), up to some tens of MB;
+
+## 20261228.81 (2026-12-31)
+- [system] a port that fails right away in the Debian mode goes back to the normal system by itself;
+- [system] fix 32-bit ports (Demon's Souls and other PS Vita ports) that stopped opening after the system had sent them to the Debian mode;
+- [system] 32-bit programs run in the Debian compatibility mode, with the system's own libraries;
+- [system] ports in the Debian compatibility mode use the system's Vulkan driver, 64-bit and 32-bit (before, they found no Vulkan at all);
+- [launcher] fix the memory that grew by about 0.4 MB every minute with the console left on the clock screen (Idle screen), up to some tens of MB;
+
 ## 20261228.80 (2026-12-31)
 > **Your console in a browser** Send games, watch the screen, see how long you played and save and close the game from a computer or phone on your network.
 - [system] new feature: the browser panel. Switch it on in Settings > Network > Browser panel and open the address it shows on a computer or phone in the same network: send games, BIOS and saves, see the console's screen, save and close the game, see how long you played, download a report. It takes the place of the simple HTTP server and keeps that switch as you left it (RK3562);
