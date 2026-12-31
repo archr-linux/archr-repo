@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.54 (2026-12-30)
+- [system] util-linux 2.41.6 and talloc 2.6.0: the newer library versions that programs built on Debian 13 ask for (RK3562);
+
+## 20261228.53 (2026-12-30)
+- [system] util-linux 2.41.6 and talloc 2.6.0: the newer library versions that programs built on Debian 13 ask for;
+
 ## 20261228.52 (2026-12-30)
 - [system] new: the libraries a Debian 13 system has and ours lacked (649, 64 and 32-bit, from official Debian packages), so ports built on Debian find them (RK3562);
 
