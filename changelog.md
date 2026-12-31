@@ -27,6 +27,20 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.80 (2026-12-31)
+> **Your console in a browser** Send games, watch the screen, see how long you played and save and close the game from a computer or phone on your network.
+- [system] new feature: the browser panel. Switch it on in Settings > Network > Browser panel and open the address it shows on a computer or phone in the same network: send games, BIOS and saves, see the console's screen, save and close the game, see how long you played, download a report. It takes the place of the simple HTTP server and keeps that switch as you left it (RK3562);
+- [launcher] new feature: games sent, renamed, moved or deleted in the browser panel show up in the list by themselves (RK3562);
+- [launcher] fix the times played, which stayed at 1 however often a game was opened; the time played is now counted as well (RK3562);
+- [launcher] fix changing only the capital letters of a file name in Files on FAT and exFAT cards, which did nothing (RK3562);
+
+## 20261228.79 (2026-12-31)
+> **Your console in a browser** Send games, watch the screen, see how long you played and save and close the game from a computer or phone on your network.
+- [system] new feature: the browser panel. Switch it on in Settings > Network > Browser panel and open the address it shows on a computer or phone in the same network: send games, BIOS and saves, see the console's screen, save and close the game, see how long you played, download a report. It takes the place of the simple HTTP server and keeps that switch as you left it;
+- [launcher] new feature: games sent, renamed, moved or deleted in the browser panel show up in the list by themselves;
+- [launcher] fix the times played, which stayed at 1 however often a game was opened; the time played is now counted as well;
+- [launcher] fix changing only the capital letters of a file name in Files on FAT and exFAT cards, which did nothing;
+
 ## 20261228.78 (2026-12-31)
 - [system] SELECT + START alone closes an app opened from the launcher (ScummVM or PPSSPP in Modules, Archer Player, the file managers); games and ports still ask for L1 too (RK3562);
 
