@@ -27,6 +27,16 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.76 (2026-12-31)
+- [launcher] fix: L1 and R1 change the list on Recent and Favorites opened from the Start Menu (RK3562);
+- [system] fix: DraStic keeps the 3D options saved in its own menu, unless the launcher sets them (RK3562);
+
+## 20261228.75 (2026-12-31)
+- [launcher] fix: L1 and R1 change the list on Recent and Favorites opened from the Start Menu;
+- [system] fix: PPSSPP and Archer-3000 menus fit the 640x480 screen;
+- [system] fix: settings saved in DraStic and in the standalone N64 emulator stay after a restart (RGB10X, RGB10 and ODROID-GO Advance Black Edition profiles);
+- [system] fix: DraStic keeps the 3D options saved in its own menu, unless the launcher sets them;
+
 ## 20261228.74 (2026-12-31)
 - [launcher] new feature: Performance and chip module 0.5.0 (Store): RAM speed (450 to 786 MHz) and a CPU undervolt tested one step at a time, both changed at once and undone on their own after a hang (R36S family); on the RK3562 it shows the RAM's real speed (RK3562);
 - [system] fix: turned on with POWER from the eMMC loader's charging screen, the console starts the system instead of going off again (RK3562);
