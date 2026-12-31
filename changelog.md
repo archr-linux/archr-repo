@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.58 (2026-12-31)
+- [system] OpenSSL 3.5.10 (64 and 32-bit): the newer version programs built on Debian 13 ask for (RK3562);
+
+## 20261228.57 (2026-12-31)
+- [system] OpenSSL 3.5.10 (64 and 32-bit): the newer version programs built on Debian 13 ask for;
+
 ## 20261228.56 (2026-12-30)
 - [system] util-linux 2.41.6 for 32-bit programs too (RK3562);
 
