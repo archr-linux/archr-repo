@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.70 (2026-12-31)
+- [system] fix: 32-bit libretro cores and ports built with an executable stack load again, as before glibc 2.41 (RK3562);
+
+## 20261228.69 (2026-12-31)
+- [system] fix: 32-bit libretro cores and ports built with an executable stack load again (PlayStation pcsx_rearmed32, gpsp), as before glibc 2.41;
+
 ## 20261228.68 (2026-12-31)
 - [system] fix: SDL opens an OpenGL ES window when a port loads the Mali driver directly (RK3562);
 
