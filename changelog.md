@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.78 (2026-12-31)
+- [system] SELECT + START alone closes an app opened from the launcher (ScummVM or PPSSPP in Modules, Archer Player, the file managers); games and ports still ask for L1 too (RK3562);
+
+## 20261228.77 (2026-12-31)
+- [system] SELECT + START alone closes an app opened from the launcher (ScummVM or PPSSPP in Modules, Archer Player, the file managers); games and ports still ask for L1 too;
+
 ## 20261228.76 (2026-12-31)
 - [launcher] fix: L1 and R1 change the list on Recent and Favorites opened from the Start Menu (RK3562);
 - [system] fix: DraStic keeps the 3D options saved in its own menu, unless the launcher sets them (RK3562);
