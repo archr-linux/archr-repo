@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.72 (2026-12-31)
+- [system] USB file transfer (MTP) moves 32 KB at a time instead of 8 KB (RK3562);
+
+## 20261228.71 (2026-12-31)
+- [system] USB file transfer (MTP) moves 32 KB at a time instead of 8 KB;
+
 ## 20261228.70 (2026-12-31)
 - [system] fix: 32-bit libretro cores and ports built with an executable stack load again, as before glibc 2.41 (RK3562);
 
