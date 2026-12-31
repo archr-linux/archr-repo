@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.66 (2026-12-31)
+- [system] fix: 32-bit Vulkan programs find a driver under panfrost (RK3562);
+
+## 20261228.65 (2026-12-31)
+- [system] fix: 32-bit Vulkan programs find a driver under panfrost (Vita ports such as Demon's Souls and God of War Collection);
+
 ## 20261228.64 (2026-12-31)
 - [system] ports the compatibility mode had taken for a missing library try native again (RK3562);
 
