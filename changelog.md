@@ -27,6 +27,20 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.74 (2026-12-31)
+- [launcher] new feature: Performance and chip module 0.5.0 (Store): RAM speed (450 to 786 MHz) and a CPU undervolt tested one step at a time, both changed at once and undone on their own after a hang (R36S family); on the RK3562 it shows the RAM's real speed (RK3562);
+- [system] fix: turned on with POWER from the eMMC loader's charging screen, the console starts the system instead of going off again (RK3562);
+- [launcher] fix: a launcher that cannot load no longer alternates with the Classic one: the session stays on the one that works (RK3562);
+- [system] new feature: the launcher's themes folder shows up as roms/themes, so themes can be copied where the games are (RK3562);
+- [system] fix: ports in compatibility mode reach PipeWire (OpenAL sound) and systemctl (RK3562);
+
+## 20261228.73 (2026-12-31)
+- [launcher] new feature: Performance and chip module 0.5.0 (Store): RAM speed (450 to 786 MHz) and a CPU undervolt tested one step at a time, both changed at once and undone on their own after a hang (R36S family); on the RK3562 it shows the RAM's real speed;
+- [system] kernel: RAM levels at 450 and 786 MHz, and CPU voltages changed without a restart;
+- [launcher] fix: a launcher that cannot load no longer alternates with the Classic one: the session stays on the one that works;
+- [system] new feature: the launcher's themes folder shows up as roms/themes, so themes can be copied where the games are;
+- [system] fix: ports in compatibility mode reach PipeWire (OpenAL sound) and systemctl;
+
 ## 20261228.72 (2026-12-31)
 - [system] USB file transfer (MTP) moves 32 KB at a time instead of 8 KB (RK3562);
 
