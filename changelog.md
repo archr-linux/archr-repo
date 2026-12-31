@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.64 (2026-12-31)
+- [system] ports the compatibility mode had taken for a missing library try native again (RK3562);
+
+## 20261228.63 (2026-12-31)
+- [system] ports the compatibility mode had taken for a missing library try native again, now that the system has Debian 13's libraries and glibc 2.41;
+
 ## 20261228.62 (2026-12-31)
 - [system] glibc 2.41 (64 and 32-bit): programs built on Debian 13 run natively (RK3562);
 
