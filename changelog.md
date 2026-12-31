@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.52 (2026-12-30)
+- [system] new: the libraries a Debian 13 system has and ours lacked (649, 64 and 32-bit, from official Debian packages), so ports built on Debian find them (RK3562);
+
+## 20261228.51 (2026-12-30)
+- [system] new: the libraries a Debian 13 system has and ours lacked (645, 64 and 32-bit, from official Debian packages), so ports built on Debian find them;
+
 ## 20261228.50 (2026-12-30)
 - [system] fix: ports that link libsamplerate (PS2Recomp) open: the library is now part of the system (RK3562);
 
