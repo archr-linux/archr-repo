@@ -27,6 +27,13 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.112 (2027-01-01)
+- [system] fix the USB setting "Windows 10 compatibility", which never turned on;
+- [system] fix internet from the PC over USB staying on a 169.254 address: the console keeps asking until the PC shares its connection;
+- [system] file transfer and network over USB are now separate devices to the PC, so Windows does not reuse the driver of the other one;
+- [system] fix Wi-Fi that could not be switched off on a console with no Wi-Fi adapter;
+- [web] new: a file that repairs the package key from the Ports menu, for consoles whose updates stop with "package key could not be loaded" (arch-r.io/docs/update/);
+
 ## 20261228.110 (2027-01-01)
 - [system] pressing the power button twice, or a button that bounces, no longer leaves the screen black when the console wakes, and it wakes faster;
 - [system] new feature: hold SELECT + START for 3 seconds to close a port, with no need for L1;
