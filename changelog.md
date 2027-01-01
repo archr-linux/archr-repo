@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.102 (2027-01-01)
+- [system] an update that stops halfway because a package was read wrong from the card now gets that package again and finishes at once, instead of waiting for the repair at the next start;
+
 ## 20261228.100 (2027-01-01)
 - [system] with Panfrost, a port that always picks the LibMali driver gets the open driver instead of stopping at the start with "Could not get EGL display" (reported in Need for Speed: Most Wanted);
 - [system] with LibMali, a 32-bit port that loads the GPU driver directly gets its Wayland display too;
