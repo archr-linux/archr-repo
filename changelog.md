@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.114 (2027-01-01)
+- [launcher] fix: without a Wi-Fi adapter, the Network page repeated the error at every search;
+- [launcher] fix: the "no state saved" notice in a port names the buttons that close it: SELECT + START held for 3 seconds;
+
 ## 20261228.112 (2027-01-01)
 - [system] fix the USB setting "Windows 10 compatibility", which never turned on;
 - [system] fix internet from the PC over USB staying on a 169.254 address: the console keeps asking until the PC shares its connection;
