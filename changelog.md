@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.116 (2027-01-01)
+- [system] fix: after a reset right after turning on, the console could start on a black screen, without the launcher;
+
 ## 20261228.114 (2027-01-01)
 - [launcher] fix: without a Wi-Fi adapter, the Network page repeated the error at every search;
 - [launcher] fix: the "no state saved" notice in a port names the buttons that close it: SELECT + START held for 3 seconds;
