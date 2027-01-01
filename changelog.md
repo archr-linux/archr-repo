@@ -30,6 +30,7 @@ entry in the same command).
 ## 20261228.134 (2027-01-01)
 - [system] fix a port that stops the launcher to free memory (Need for Speed Most Wanted): it no longer closes itself and leaves a black screen;
 - [system] fix ports that start gptokeyb2 by themselves (Carrion): the buttons and the exit shortcut work in them;
+- [web] new feature: module showcase at https://arch-r.io/modules, with what each module can access, votes and how to make your own;
 
 ## 20261228.132 (2027-01-01)
 - [system] new feature: on the RK3326, a console whose kernel crashes again and again gets its CPU limited to 1296 MHz, with a notice on the screen; the Performance and chip module undoes it;
