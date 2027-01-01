@@ -27,6 +27,12 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.124 (2027-01-01)
+- [launcher] new feature: screen refresh rate, in Settings › Sound and screen and in each game's menu, on screens with more than one (R36S clones among them); the screen goes back by itself in 10 seconds if you do not keep the new rate;
+- [launcher] new feature: modules can read the screen's refresh rates and ask to change them, with a permission of its own;
+- [system] a short SELECT + START in a port says to hold them to leave it;
+- [system] FN also closes an open tool, such as PortMaster or the file manager; while it installs or writes files it stays open;
+
 ## 20261228.122 (2027-01-01)
 - [system] fix: an update started while a new one was being published stopped with "signature is invalid"; it now waits and tries again by itself;
 
