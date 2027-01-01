@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.110 (2027-01-01)
+- [system] pressing the power button twice, or a button that bounces, no longer leaves the screen black when the console wakes, and it wakes faster;
+- [system] new feature: hold SELECT + START for 3 seconds to close a port, with no need for L1;
+- [system] L1 + SELECT + START closes a port on the first try again;
+
 ## 20261228.108 (2027-01-01)
 - [system] a library damaged on the card that makes the launcher crash at start is now found and its package installed again on its own, when there is network;
 
