@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.88 (2027-01-01)
+- [system] PlayStation: PCSX ReARMed updated to its December 2026 version, with faster fast-forward and newer fixes to the recompiler, CD-ROM and save states;
+
 ## 20261228.86 (2026-12-31)
 - [system] fix sound in ports that run in the Debian compatibility mode: GTA 3 and Vice City no longer close by themselves;
 - [system] RK3562: fix ports that need Mono (Stardew Valley) on a system where PortMaster was never opened, and ports on the second card that could not find PortMaster;
