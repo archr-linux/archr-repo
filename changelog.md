@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.122 (2027-01-01)
+- [system] fix: an update started while a new one was being published stopped with "signature is invalid"; it now waits and tries again by itself;
+
 ## 20261228.120 (2027-01-01)
 - [launcher] fix: when the screen takes long to come up, the console no longer swaps the launcher you chose (full or minimal);
 
