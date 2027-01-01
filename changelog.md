@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.126 (2027-01-01)
+- [system] fix: after a port that draws by itself was closed by force (out of memory, or the exit buttons), the screen could stay black until a restart; it now comes back at once;
+
 ## 20261228.124 (2027-01-01)
 - [launcher] new feature: screen refresh rate, in Settings › Sound and screen and in each game's menu, on screens with more than one (R36S clones among them); the screen goes back by itself in 10 seconds if you do not keep the new rate;
 - [launcher] new feature: modules can read the screen's refresh rates and ask to change them, with a permission of its own;
