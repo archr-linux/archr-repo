@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.98 (2027-01-01)
+- [system] with Panfrost, a 64-bit port that runs in the compatibility mode can open its window instead of stopping at the start with "Could not get EGL display" (reported in Grand Theft Auto Vice City, Vampire Survivors and Cuphead);
+
 ## 20261228.96 (2027-01-01)
 - [system] with LibMali, a port that loads the GPU driver directly gets its Wayland display instead of stopping at the start with "Could not get EGL display" (seen in The Wind Waker and Mario Kart Wii ports);
 
