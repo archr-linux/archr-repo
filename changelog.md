@@ -27,6 +27,25 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.84 (2026-12-31)
+> **Our own emulators by default** N64 opens in Archer Ultra 64, PSP in Archer-3000 and Dreamcast in ArcherFly, all in Vulkan and with the saves you already had.
+- [system] new feature: Archer Ultra 64, our Nintendo 64 emulator, in Vulkan, is the new default for N64: Wave Race 64 goes from 45% to 97% of full speed on the RK3326. It starts from the save you had in Mupen64Plus; a game it cannot run reopens in Mupen64Plus by itself, with the newest save;
+- [system] Archer-3000 is the default for PSP and ArcherFly for Dreamcast, Naomi and Atomiswave. PPSSPP, Flycast and Mupen64Plus stay installed, and an emulator you picked yourself stays picked;
+- [system] Archer-3000 uses the same saves and states as PPSSPP; the ones made in its beta move over by themselves;
+- [system] ArcherFly: a Dreamcast game with no memory card of its own starts from the card RetroArch's Flycast used, with the saves it had there;
+- [system] fix PSP saves that were left out of Sync saves;
+- [launcher] the N64 save converter also takes Archer Ultra 64 saves;
+- [web] new posts: Archer Ultra 64, with its measurements, and the browser panel, with pictures; the docs name the new default emulators;
+
+## 20261228.83 (2026-12-31)
+> **Our own emulators by default** N64 opens in Archer Ultra 64, PSP in Archer-3000 and Dreamcast in ArcherFly, all in Vulkan and with the saves you already had.
+- [system] new feature: Archer Ultra 64, our Nintendo 64 emulator, in Vulkan, is the new default for N64: Wave Race 64 goes from 45% to 97% of full speed on the RK3326. It starts from the save you had in Mupen64Plus; a game it cannot run reopens in Mupen64Plus by itself, with the newest save;
+- [system] Archer-3000 is the default for PSP and ArcherFly for Dreamcast, Naomi and Atomiswave. PPSSPP, Flycast and Mupen64Plus stay installed, and an emulator you picked yourself stays picked;
+- [system] Archer-3000 uses the same saves and states as PPSSPP; the ones made in its beta move over by themselves;
+- [system] ArcherFly: a Dreamcast game with no memory card of its own starts from the card RetroArch's Flycast used, with the saves it had there;
+- [system] fix PSP saves that were left out of Sync saves;
+- [launcher] the N64 save converter also takes Archer Ultra 64 saves;
+
 ## 20261228.82 (2026-12-31)
 - [system] new feature: Vulkan for 32-bit programs and ports on the RK3562 (RG43V PRO, RG52 MINI);
 - [system] a port that fails right away in the Debian mode goes back to the normal system by itself;
