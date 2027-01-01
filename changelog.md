@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.134 (2027-01-01)
+- [system] fix a port that stops the launcher to free memory (Need for Speed Most Wanted): it no longer closes itself and leaves a black screen;
+- [system] fix ports that start gptokeyb2 by themselves (Carrion): the buttons and the exit shortcut work in them;
+
 ## 20261228.132 (2027-01-01)
 - [system] new feature: on the RK3326, a console whose kernel crashes again and again gets its CPU limited to 1296 MHz, with a notice on the screen; the Performance and chip module undoes it;
 - [system] fix a disc list (.m3u) made on another system: its discs are looked for on this card, and a missing disc is named on the screen;
