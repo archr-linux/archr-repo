@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.90 (2027-01-01)
+- [system] ports that need the video filters of FFmpeg 4 (libavfilter.so.7), such as wiliwili, find them in the system;
+
 ## 20261228.88 (2027-01-01)
 - [system] PlayStation: PCSX ReARMed updated to its December 2026 version, with faster fast-forward and newer fixes to the recompiler, CD-ROM and save states;
 
