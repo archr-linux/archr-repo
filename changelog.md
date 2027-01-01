@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.96 (2027-01-01)
+- [system] with LibMali, a port that loads the GPU driver directly gets its Wayland display instead of stopping at the start with "Could not get EGL display" (seen in The Wind Waker and Mario Kart Wii ports);
+
 ## 20261228.94 (2027-01-01)
 - [system] fix ports that stop the game menu to free memory (Need for Speed: Most Wanted among them) closing themselves and leaving a black screen until the console was reset;
 
