@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.118 (2027-01-01)
+- [system] fix: PortMaster can now be closed with SELECT + START while it is still loading;
+
 ## 20261228.116 (2027-01-01)
 - [system] fix: after a reset right after turning on, the console could start on a black screen, without the launcher;
 
