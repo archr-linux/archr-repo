@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.132 (2027-01-01)
+- [system] new feature: on the RK3326, a console whose kernel crashes again and again gets its CPU limited to 1296 MHz, with a notice on the screen; the Performance and chip module undoes it;
+- [system] fix a disc list (.m3u) made on another system: its discs are looked for on this card, and a missing disc is named on the screen;
+
 ## 20261228.130 (2027-01-01)
 - [system] fix: on cards that read fast, a game that loads fast is no longer closed for lack of memory with most of the swap free;
 
