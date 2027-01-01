@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.128 (2027-01-01)
+- [system] fix: after a port that takes the screen, the launcher could stop answering the buttons until a volume key was pressed;
+- [system] new feature: a game that closes at once because its system's BIOS is missing now says which file to copy;
+- [system] fix: QuickNES is no longer offered for the Famicom Disk System, which it does not run;
+
 ## 20261228.126 (2027-01-01)
 - [system] fix: after a port that draws by itself was closed by force (out of memory, or the exit buttons), the screen could stay black until a restart; it now comes back at once;
 
