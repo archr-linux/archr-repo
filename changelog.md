@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.130 (2027-01-01)
+- [system] fix: on cards that read fast, a game that loads fast is no longer closed for lack of memory with most of the swap free;
+
 ## 20261228.128 (2027-01-01)
 - [system] fix: after a port that takes the screen, the launcher could stop answering the buttons until a volume key was pressed;
 - [system] new feature: a game that closes at once because its system's BIOS is missing now says which file to copy;
