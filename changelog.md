@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.106 (2027-01-01)
+- [system] fix the M8C tool staying open with no way out when no Dirtywave M8 is connected: it goes back to the menu with a notice (from the first start after the update);
+
 ## 20261228.104 (2027-01-01)
 - [system] fix PSP games (PPSSPP and Archer-3000) not closing with Select+Start more than 5 minutes after the last save: a question opened instead and pressing the pair again did nothing;
 
