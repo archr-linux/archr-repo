@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.86 (2026-12-31)
+- [system] fix sound in ports that run in the Debian compatibility mode: GTA 3 and Vice City no longer close by themselves;
+- [system] RK3562: fix ports that need Mono (Stardew Valley) on a system where PortMaster was never opened, and ports on the second card that could not find PortMaster;
+- [web] the overlay generator says that the R36H (HL-R36H-V21) needs the Clone image; with the Original image the buttons do not work;
+
 ## 20261228.84 (2026-12-31)
 > **Our own emulators by default** N64 opens in Archer Ultra 64, PSP in Archer-3000 and Dreamcast in ArcherFly, all in Vulkan and with the saves you already had.
 - [system] new feature: Archer Ultra 64, our Nintendo 64 emulator, in Vulkan, is the new default for N64: Wave Race 64 goes from 45% to 97% of full speed on the RK3326. It starts from the save you had in Mupen64Plus; a game it cannot run reopens in Mupen64Plus by itself, with the newest save;
