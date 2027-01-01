@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.94 (2027-01-01)
+- [system] fix ports that stop the game menu to free memory (Need for Speed: Most Wanted among them) closing themselves and leaving a black screen until the console was reset;
+
 ## 20261228.92 (2027-01-01)
 - [system] fix the sound library (SDL2) writing to memory it had already given back when a program turns its sound off, which could close the launcher, a game or a port by itself;
 - [system] updates that replace SDL2 together with the 32-bit libraries keep the right SDL2 in use without a restart;
