@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.120 (2027-01-01)
+- [launcher] fix: when the screen takes long to come up, the console no longer swaps the launcher you chose (full or minimal);
+
 ## 20261228.118 (2027-01-01)
 - [system] fix: PortMaster can now be closed with SELECT + START while it is still loading;
 
