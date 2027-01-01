@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.108 (2027-01-01)
+- [system] a library damaged on the card that makes the launcher crash at start is now found and its package installed again on its own, when there is network;
+
 ## 20261228.106 (2027-01-01)
 - [system] fix the M8C tool staying open with no way out when no Dirtywave M8 is connected: it goes back to the menu with a notice (from the first start after the update);
 
