@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.146 (2027-01-02)
+- [system] fix the screen freezing after closing some ports with their own shortcut, such as Switchfin;
+- [system] fix the console staying in performance mode, and being reported as turned off during a game, after such a port;
+
 ## 20261228.144 (2027-01-02)
 - [system] fix black screen in the compatibility mode in ports that use PortMaster's Weston, such as Switchfin, which also kept other ports from opening until the next start;
 - [system] fix some GTK ports that closed at the start because the system did not recognize picture files;
