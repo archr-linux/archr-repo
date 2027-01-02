@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds the store catalogue the ArcherOS launcher reads instead of asking
-// the GitHub API itself: every answer its theme and module stores need,
+// the GitHub API itself: every answer its theme, module and boot screen stores need,
 // keyed by the exact API URL the launcher builds, trimmed to the fields it
 // reads. null means GitHub answered 404. An answer the launcher does not
 // find here it asks GitHub for, as before.
@@ -12,6 +12,7 @@ const API = 'https://api.github.com';
 const STORES = [
   { topic: 'archr-launcher-theme', sorts: ['stars', 'updated'], trees: true },
   { topic: 'archr-launcher-module', sorts: ['stars'], trees: false },
+  { topic: 'archr-boot-screen', sorts: ['stars', 'updated'], trees: false },
 ];
 const EXTRA_RELEASES = ['archr-linux/archr-modules']; // the reviewed list
 
