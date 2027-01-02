@@ -27,6 +27,16 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.136 (2027-01-01)
+- [system] new feature: boot screens, the console plays the animation you chose while it starts;
+- [launcher] new feature: Settings › Appearance › Boot screen, a store of animations to install, test and use, plus your own files from the `bootscreens` folder of the games card;
+- [launcher] fix the stores of themes, modules and boot screens taking up to two hours to show a new version; now it takes minutes;
+- [launcher] fix pressing B just as a theme finished installing: the next theme of the store opened with an error;
+- [system] fix 32-bit ports that use the Debian libraries (Oceanhorn) not finding the Panfrost video driver;
+- [flasher] fix, on Windows, a card mounted without a drive letter stopping the write with "device_busy" (1.7.4);
+- [flasher] fix R36 Ultra and XiFan XF35H cards written on Windows: the boot file had line endings the console's bootloader does not read; write the card again if yours does not start (1.7.4);
+- [web] new feature: boot screen showcase at https://arch-r.io/boot-screens, with every screen animated, votes and how to make your own;
+
 ## 20261228.134 (2027-01-01)
 - [system] fix a port that stops the launcher to free memory (Need for Speed Most Wanted): it no longer closes itself and leaves a black screen;
 - [system] fix ports that start gptokeyb2 by themselves (Carrion): the buttons and the exit shortcut work in them;
