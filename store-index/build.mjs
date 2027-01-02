@@ -6,7 +6,7 @@
 // find here it asks GitHub for, as before.
 //
 //   GITHUB_TOKEN=... node store-index/build.mjs OUT.json
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const API = 'https://api.github.com';
 const STORES = [
@@ -14,6 +14,9 @@ const STORES = [
   { topic: 'archr-launcher-module', sorts: ['stars'], trees: false },
   { topic: 'archr-boot-screen', sorts: ['stars', 'updated'], trees: false },
 ];
+// Repositories taken out of the stores (offensive content, art without
+// permission): "owner/repo", in lower case.
+const BLOCKED = new Set(JSON.parse(readFileSync(new URL('./blocked.json', import.meta.url), 'utf8')));
 const EXTRA_RELEASES = ['archr-linux/archr-modules']; // the reviewed list
 
 const token = process.env.GITHUB_TOKEN;
@@ -46,7 +49,8 @@ for (const store of STORES) {
   for (const sort of store.sorts) {
     const url = `${API}/search/repositories?q=topic:${store.topic}+archived:false&sort=${sort}&order=desc&per_page=30`;
     const json = await api(url);
-    const items = (json?.items ?? []).map((i) => ({
+    const allowed = (json?.items ?? []).filter((i) => !BLOCKED.has(`${i.owner.login}/${i.name}`.toLowerCase()));
+    const items = allowed.map((i) => ({
       owner: { login: i.owner.login },
       name: i.name,
       stargazers_count: i.stargazers_count,
