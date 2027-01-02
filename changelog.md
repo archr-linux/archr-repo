@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.144 (2027-01-02)
+- [system] fix black screen in the compatibility mode in ports that use PortMaster's Weston, such as Switchfin, which also kept other ports from opening until the next start;
+- [system] fix some GTK ports that closed at the start because the system did not recognize picture files;
+
 ## 20261228.142 (2027-01-02)
 - [launcher] fix a background picture that some themes loaded over and over with the screen still, using the processor and growing the launcher's memory;
 
