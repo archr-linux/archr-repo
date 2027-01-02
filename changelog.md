@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.138 (2027-01-02)
+- [system] new feature: Saturn games can start with the BIOS, in Settings › Games › Start with the BIOS, for the systems whose emulator offers it;
+- [system] update YabaSanshiro to 1.6.5 (Saturn);
+- [launcher] fix trying boot screens one after another leaving a little video memory in use each time;
+
 ## 20261228.136 (2027-01-01)
 - [system] new feature: boot screens, the console plays the animation you chose while it starts;
 - [launcher] new feature: Settings › Appearance › Boot screen, a store of animations to install, test and use, plus your own files from the `bootscreens` folder of the games card;
