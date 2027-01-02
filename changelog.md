@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.152 (2027-01-02)
+- [system] Real sleep: a console that does not wake up from it twice in a row goes back to the alternative sleep by itself, with a notice; it can be switched on again in Settings › Battery;
+- [system] fix, on the RK3562, ports that bring an old libjpeg of their own, such as Morrowind, stopping with a library error as they open;
+- [flasher] on Windows, say when the ransomware protection (Controlled folder access) blocked the write, and how to allow the flasher (1.7.5);
+
 ## 20261228.150 (2027-01-02)
 - [system] ports: the notice that says to hold SELECT + START to leave now comes back if the two are tapped again, and not only the first time;
 
