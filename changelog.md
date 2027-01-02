@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.150 (2027-01-02)
+- [system] ports: the notice that says to hold SELECT + START to leave now comes back if the two are tapped again, and not only the first time;
+
 ## 20261228.148 (2027-01-02)
 - [system] fix: no game opened until the next start if the system's log folder was deleted with the console on;
 - [system] fix: after an update, RetroArch games could fail to open until the next start if the system's temporary folder had been deleted;
