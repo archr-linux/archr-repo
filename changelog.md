@@ -27,6 +27,9 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.142 (2027-01-02)
+- [launcher] fix a background picture that some themes loaded over and over with the screen still, using the processor and growing the launcher's memory;
+
 ## 20261228.140 (2027-01-02)
 - [launcher] new feature: install themes, modules and boot screens without internet, by copying the file to the themes, modules or bootscreens folder of the games card;
 - [launcher] new feature: a notice says when there is something new to install on the games card;
