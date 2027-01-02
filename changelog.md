@@ -27,6 +27,10 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.148 (2027-01-02)
+- [system] fix: no game opened until the next start if the system's log folder was deleted with the console on;
+- [system] fix: after an update, RetroArch games could fail to open until the next start if the system's temporary folder had been deleted;
+
 ## 20261228.146 (2027-01-02)
 - [system] fix the screen freezing after closing some ports with their own shortcut, such as Switchfin;
 - [system] fix the console staying in performance mode, and being reported as turned off during a game, after such a port;
