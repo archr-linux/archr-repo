@@ -27,6 +27,11 @@ highlight with `--highlight "<title>" "<sentence>"` (with or without an
 entry in the same command).
 -->
 
+## 20261228.140 (2027-01-02)
+- [launcher] new feature: install themes, modules and boot screens without internet, by copying the file to the themes, modules or bootscreens folder of the games card;
+- [launcher] new feature: a notice says when there is something new to install on the games card;
+- [web] themes and modules pages have a download button with the file for the card;
+
 ## 20261228.138 (2027-01-02)
 - [system] new feature: Saturn games can start with the BIOS, in Settings › Games › Start with the BIOS, for the systems whose emulator offers it;
 - [system] update YabaSanshiro to 1.6.5 (Saturn);
